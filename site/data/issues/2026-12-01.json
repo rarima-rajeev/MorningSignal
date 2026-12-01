@@ -1,0 +1,131 @@
+{
+ "date": "2026-12-01",
+ "mode": "Live run",
+ "run_at": "2026-12-01T00:52:18+00:00",
+ "trigger": "schedule",
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "items": [
+  {
+   "id": "D-0184-2027",
+   "kind": "Recall",
+   "date": "20261125",
+   "name": "Advanced Cosmetic Research Laboratories, Inc.",
+   "facts": "Class II recall by Advanced Cosmetic Research Laboratories, Inc.. Product: shield labs BODY ACNE WASH (benzoyl peroxide10%), 8.5 fl oz / 250 mL bottles, Distributed by Shield Skin LLC, Miami, FL 333130 UPC 1 991284 72073 2. Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0184-2027\"",
+   "summary": "Advanced Cosmetic Research Laboratories recalled shield labs BODY ACNE WASH due to CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0193-2027",
+   "kind": "Recall",
+   "date": "20261125",
+   "name": "Teva Pharmaceuticals USA, Inc",
+   "facts": "Class II recall by Teva Pharmaceuticals USA, Inc. Product: Dasatinib Tablets, 100 mg, 30 Tablets per bottle, Rx only, Manufactured For: Teva Pharmaceuticals, Parsippany, NJ 07054.  NDC: 0480-5104-56. Reason: Product Mix-up: 50mg Dasatinib tablets found in two bottles of Dasatinib 100mg tablets.. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0193-2027\"",
+   "summary": "Teva Pharmaceuticals USA recalled Dasatinib Tablets due to a product mix-up involving 50mg tablets in 100mg bottles.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0183-2027",
+   "kind": "Recall",
+   "date": "20261125",
+   "name": "Unichem Pharmaceuticals USA Inc.",
+   "facts": "Class II recall by Unichem Pharmaceuticals USA Inc.. Product: Amiodarone Hydrochloride Tablets, USP, 200 mg, 60 Tablets per bottle, Rx Only, Manufactured by: UNICHEM LABORATORIES LTD., Ind. Area, Meerut Road, Ghaziabad -201 003, India. Manufactured for: UNICHEM LABORATORIES (USA), INC., East Brunswick, NJ 08816.  NDC: 29300-359-16. Reason: Presence of Foreign Substance. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0183-2027\"",
+   "summary": "Unichem Pharmaceuticals USA recalled Amiodarone Hydrochloride Tablets due to the presence of a foreign substance.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0187-2027",
+   "kind": "Recall",
+   "date": "20261125",
+   "name": "SUN PHARMACEUTICAL INDUSTRIES INC",
+   "facts": "Class II recall by SUN PHARMACEUTICAL INDUSTRIES INC. Product: Sumatriptan and Naproxen Sodium Tablets, 85mg/500mg, 9-count bottle, Rx only, Northstar Healthcase Holdings Ltd., NDC 16714-891-01.. Reason: Failed Dissolution Specifications: (OOS) results was observed for dissolution Test during the analysis performed at the 12month Stability. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0187-2027\"",
+   "summary": "Sun Pharmaceutical Industries recalled Sumatriptan and Naproxen Sodium Tablets because of failed dissolution specifications at 12-month stability.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0186-2027",
+   "kind": "Recall",
+   "date": "20261125",
+   "name": "SUN PHARMACEUTICAL INDUSTRIES INC",
+   "facts": "Class II recall by SUN PHARMACEUTICAL INDUSTRIES INC. Product: Sumatriptan and Naproxen Sodium Tablets, 85mg/500mg,9-count bottle,  Rx only, SUN PHARMA, NDC 47335-410-22.. Reason: Failed Dissolution Specifications: (OOS) results was observed for dissolution Test during the analysis performed at the 12month Stability. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0186-2027\"",
+   "summary": "Sun Pharmaceutical Industries recalled Sumatriptan and Naproxen Sodium Tablets distributed under Sun Pharma due to failed dissolution specifications.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0190-2027",
+   "kind": "Recall",
+   "date": "20261125",
+   "name": "American Regent, Inc.",
+   "facts": "Class II recall by American Regent, Inc.. Product: Cyanocobalamin Injection, USP, 1,000 mcg/mL, 1 mL in a 2mL  Multiple-Dose Vial, Rx only, American Regent, Inc., Shirley, NY 11967, Pack NDC: 0517-0031-25, Vial NDC 0517-0031-01.. Reason: Presence of Particulate Matter: presence of cellulose fiber. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0190-2027\"",
+   "summary": "American Regent recalled Cyanocobalamin Injection due to the presence of particulate matter identified as cellulose fiber.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0188-2027",
+   "kind": "Recall",
+   "date": "20261125",
+   "name": "KM PHARMACEUTICAL CO., LTD.",
+   "facts": "Class II recall by KM PHARMACEUTICAL CO., LTD.. Product: foamgle Mouthwash, Super Mint (Allantoin 0.05%), 50 ml/1.69 fl. oz per bottle, Manufacturer & Distributor: KM PHARMACEUTICAL Co., Ltd., 121 Pyeongtaekhang-ro, 268 beon-gil, Poseung-eup, Pyeongtaek, Gyeonggi 17953, South Korea.  NDC Carton: 50555-210-02; NDC Bottle:  50555-210-01. Reason: cGMP Deviations.. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0188-2027\"",
+   "summary": "KM PHARMACEUTICAL CO., LTD. recalled foamgle Mouthwash due to cGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0191-2027",
+   "kind": "Recall",
+   "date": "20261125",
+   "name": "B BRAUN MEDICAL INC",
+   "facts": "Class II recall by B BRAUN MEDICAL INC. Product: Sterile Water for Injection, USP, 2000 mL, 2L Bag, B. Braun Medical Inc., Bethlehem, PA 18018 USA, NDC 0264-7385-50.. Reason: Lack of Assurance of Sterility. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0191-2027\"",
+   "summary": "B Braun Medical recalled Sterile Water for Injection due to a lack of assurance of sterility.",
+   "name_matches_source": true
+  },
+  {
+   "id": "13e445bc-9a07-42fe-b38f-f628a7215550@20261121",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261121",
+   "name": "Olanzapine",
+   "facts": "Updated label for Olanzapine (NorthStar RxLLC). Boxed warning: WARNING: INCREASED MORTALITY IN ELDERLY PATIENTS WITH DEMENTIA-RELATED PSYCHOSIS Elderly patients with dementia-related psychosis treated with antipsychotic drugs are at an increased risk of death. Analyses of seventeen placebo-controlled trials (modal duration of 10 weeks), largely in patients taking atypical antipsychotic drugs, revealed a risk of death in drug-treated patients of between 1.6 to 1.7 times the risk of death in placebo-treated patients. Over the course of a typical 10-week contr",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=13e445bc-9a07-42fe-b38f-f628a7215550",
+   "summary": "The Olanzapine label by NorthStar RxLLC was updated; its boxed warning covers increased mortality in elderly patients with dementia-related psychosis.",
+   "name_matches_source": true
+  }
+ ],
+ "why_it_matters": {
+  "text": "These recalls and updates highlight critical quality and safety issues including product mix-ups, contamination, and labeling updates for pharma teams (D-0193-2027, D-0190-2027, 13e445bc-9a07-42fe-b38f-f628a7215550@20261121).",
+  "sources": [
+   {
+    "id": "D-0193-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0193-2027\""
+   },
+   {
+    "id": "D-0190-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0190-2027\""
+   },
+   {
+    "id": "13e445bc-9a07-42fe-b38f-f628a7215550@20261121",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=13e445bc-9a07-42fe-b38f-f628a7215550"
+   }
+  ]
+ },
+ "checks": {
+  "lines": 9,
+  "linked_to_source": 9,
+  "name_matches_source": 9,
+  "dropped_unsourced": 0,
+  "missing_from_ai": 0,
+  "why_it_matters_cited": true
+ },
+ "cost": {
+  "tokens_in": 1318,
+  "tokens_out": 712,
+  "usd": 0.00218,
+  "inr": 0.194
+ }
+}
