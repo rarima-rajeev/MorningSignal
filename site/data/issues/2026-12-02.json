@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-02",
+ "mode": "Live run",
+ "run_at": "2026-12-02T09:59:48+00:00",
+ "trigger": "schedule",
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "items": [
+  {
+   "id": "10de1ea8-43ff-4c2d-9094-2ae4f07b7b6d@20261124",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261124",
+   "name": "Quetiapine Fumarate",
+   "facts": "Updated label for Quetiapine Fumarate (REMEDYREPACK INC.). Boxed warning: WARNING: INCREASED MORTALITY IN ELDERLY PATIENTS WITH DEMENTIA-RELATED PSYCHOSIS; and SUICIDAL THOUGHTS AND BEHAVIORS Increased Mortality in Elderly Patients with Dementia-Related Psychosis Elderly patients with dementia-related psychosis treated with antipsychotic drugs are at an increased risk of death [see Warnings and Precautions (5.1) ] . Quetiapine is not approved for the treatment of patients with dementia-related psychosis [see Warnings and Precautions (5.1) ] . Suicidal Thoughts and Beh",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10de1ea8-43ff-4c2d-9094-2ae4f07b7b6d",
+   "summary": "The label for Quetiapine Fumarate by REMEDYREPACK INC. was updated, and its boxed warning covers increased mortality in elderly patients with dementia-related psychosis as well as suicidal thoughts and behaviors.",
+   "name_matches_source": true
+  },
+  {
+   "id": "1b65d27e-5086-4a87-8387-c49f3d060978@20261126",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261126",
+   "name": "Lithium Carbonate",
+   "facts": "Updated label for Lithium Carbonate (Glenmark Pharmaceuticals Inc., USA). Boxed warning: WARNING Lithium toxicity is closely related to serum lithium levels, and can occur at doses close to therapeutic levels. Facilities for prompt and accurate serum lithium determinations should be available before initiating therapy (see DOSAGE AND ADMINISTRATION ).",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1b65d27e-5086-4a87-8387-c49f3d060978",
+   "summary": "The label for Glenmark Pharmaceuticals Inc., USA's Lithium Carbonate was updated, and its boxed warning covers lithium toxicity closely related to serum levels.",
+   "name_matches_source": true
+  },
+  {
+   "id": "26dbad66-13c4-4906-88b3-ab7ee191466c@20261125",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261125",
+   "name": "Amphetamine Sulfate",
+   "facts": "Updated label for Amphetamine Sulfate (Granules Pharmaceuticals Inc.). Boxed warning: WARNING: ABUSE, MISUSE, AND ADDICTION Amphetamine sulfate tablet has a high potential for abuse and misuse, which can lead to the development of a substance use disorder, including addiction. Misuse and abuse of CNS stimulants, including amphetamine sulfate, can result in overdose and death (see OVERDOSAGE), and this risk is increased with higher doses or unapproved methods of administration, such as snorting or injection. Before prescribing amphetamine sulfate tablets, assess each patient\u2019s ris",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26dbad66-13c4-4906-88b3-ab7ee191466c",
+   "summary": "Granules Pharmaceuticals Inc. updated the label for Amphetamine Sulfate, and its boxed warning covers abuse, misuse, and addiction risks.",
+   "name_matches_source": true
+  }
+ ],
+ "why_it_matters": {
+  "text": "These updates matter for a pharma team's labeling and safety tracking as labels were updated for products carrying boxed warnings for severe risks including mortality, toxicity, and addiction [10de1ea8-43ff-4c2d-9094-2ae4f07b7b6d@20261124, 1b65d27e-5086-4a87-8387-c49f3d060978@20261126, 26dbad66-13c4-4906-88b3-ab7ee191466c@20261125].",
+  "sources": [
+   {
+    "id": "10de1ea8-43ff-4c2d-9094-2ae4f07b7b6d@20261124",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10de1ea8-43ff-4c2d-9094-2ae4f07b7b6d"
+   },
+   {
+    "id": "1b65d27e-5086-4a87-8387-c49f3d060978@20261126",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1b65d27e-5086-4a87-8387-c49f3d060978"
+   },
+   {
+    "id": "26dbad66-13c4-4906-88b3-ab7ee191466c@20261125",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26dbad66-13c4-4906-88b3-ab7ee191466c"
+   }
+  ]
+ },
+ "checks": {
+  "lines": 3,
+  "linked_to_source": 3,
+  "name_matches_source": 3,
+  "dropped_unsourced": 0,
+  "missing_from_ai": 0,
+  "why_it_matters_cited": true
+ },
+ "cost": {
+  "tokens_in": 637,
+  "tokens_out": 554,
+  "usd": 0.00158,
+  "inr": 0.14
+ }
+}
