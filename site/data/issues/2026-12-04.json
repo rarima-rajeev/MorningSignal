@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-04",
+ "mode": "Live run",
+ "run_at": "2026-12-04T20:14:18+00:00",
+ "trigger": "schedule",
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "items": [
+  {
+   "id": "000dc81d-ab91-450c-8eae-8eb74e72296f@20261120",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261120",
+   "name": "ENTRESTO",
+   "facts": "Updated label for ENTRESTO (Novartis Pharmaceuticals Corporation). Boxed warning: WARNING: FETAL TOXICITY When pregnancy is detected, discontinue ENTRESTO as soon as possible (5.1) Drugs that act directly on the renin-angiotensin system can cause injury and death to the developing fetus (5.1) WARNING: FETAL TOXICITY See full prescribing information for complete boxed warning. When pregnancy is detected, discontinue ENTRESTO as soon as possible. ( 5.1 ) Drugs that act directly on the renin-angiotensin system can cause injury and death to the developing fetus. ( 5.1 )",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f",
+   "summary": "Novartis Pharmaceuticals Corporation updated the label for ENTRESTO, which carries a boxed warning covering fetal toxicity.",
+   "name_matches_source": true
+  },
+  {
+   "id": "04d34bce-1296-d2b9-e063-6394a90a7018@20261130",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261130",
+   "name": "Sunitinib Malate",
+   "facts": "Updated label for Sunitinib Malate (Novugen Pharma (USA) LLC.). Boxed warning: WARNING: HEPATOTOXICITY Hepatotoxicity may be severe, and in some cases, fatal. Monitor hepatic function and interrupt, dose reduce, or discontinue sunitinib malate capsules as recommended [see Warnings and Precautions ( 5.1 )] . WARNING: HEPATOTOXICITY See full prescribing information for complete boxed warning. Hepatotoxicity may be severe, and in some cases fatal. Monitor hepatic function and interrupt, dose reduce, or discontinue sunitinib malate capsules as recommended [see Warnings and Pre",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=04d34bce-1296-d2b9-e063-6394a90a7018",
+   "summary": "Novugen Pharma (USA) LLC. updated the label for Sunitinib Malate, which includes a boxed warning covering hepatotoxicity.",
+   "name_matches_source": true
+  },
+  {
+   "id": "14d98490-4f8f-4d2f-a4e9-7a3d7a0199ba@20261130",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261130",
+   "name": "alogliptin and metformin hydrochloride",
+   "facts": "Updated label for alogliptin and metformin hydrochloride (Padagis Israel Pharmaceuticals Ltd). Boxed warning: WARNING: LACTIC ACIDOSIS Postmarketing cases of metformin-associated lactic acidosis have resulted in death, hypothermia, hypotension, and resistant bradyarrhythmia's. The onset of metformin-associated lactic acidosis is often subtle, accompanied only by nonspecific symptoms such as malaise, myalgias, respiratory distress, somnolence, and abdominal pain. Metformin-associated lactic acidosis was characterized by elevated blood lactate levels (greater than 5 mmol/L), anion gap acidosis (without ev",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14d98490-4f8f-4d2f-a4e9-7a3d7a0199ba",
+   "summary": "Padagis Israel Pharmaceuticals Ltd updated the label for alogliptin and metformin hydrochloride, which carries a boxed warning covering lactic acidosis.",
+   "name_matches_source": true
+  }
+ ],
+ "why_it_matters": {
+  "text": "These label updates matter for pharma labeling and safety teams to maintain current knowledge of products bearing boxed warnings for fetal toxicity, hepatotoxicity, and lactic acidosis.",
+  "sources": [
+   {
+    "id": "000dc81d-ab91-450c-8eae-8eb74e72296f@20261120",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f"
+   },
+   {
+    "id": "04d34bce-1296-d2b9-e063-6394a90a7018@20261130",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=04d34bce-1296-d2b9-e063-6394a90a7018"
+   },
+   {
+    "id": "14d98490-4f8f-4d2f-a4e9-7a3d7a0199ba@20261130",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14d98490-4f8f-4d2f-a4e9-7a3d7a0199ba"
+   }
+  ]
+ },
+ "checks": {
+  "lines": 3,
+  "linked_to_source": 3,
+  "name_matches_source": 3,
+  "dropped_unsourced": 0,
+  "missing_from_ai": 0,
+  "why_it_matters_cited": true
+ },
+ "cost": {
+  "tokens_in": 706,
+  "tokens_out": 462,
+  "usd": 0.00137,
+  "inr": 0.122
+ }
+}
