@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-05",
+ "mode": "Live run",
+ "run_at": "2026-12-05T19:47:38+00:00",
+ "trigger": "schedule",
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "items": [
+  {
+   "id": "154ad94e-b775-4a10-ab0f-2874a0782db9@20261130",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261130",
+   "name": "Febuxostat",
+   "facts": "Updated label for Febuxostat (Ascend Laboratories, LLC). Boxed warning: WARNING: CARDIOVASCULAR DEATH Gout patients with established cardiovascular (CV) disease treated with febuxostat had a higher rate of CV death compared to those treated with allopurinol in a CV outcomes study [see Warnings and Precautions ( 5.1 )]. Consider the risks and benefits of febuxostat when deciding to prescribe or continue patients on febuxostat. Febuxostat should only be used in patients who have an inadequate response to a maximally titrated dose of allopurinol, who are intolerant to ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=154ad94e-b775-4a10-ab0f-2874a0782db9",
+   "summary": "The label for Ascend Laboratories, LLC's Febuxostat was updated, and its boxed warning covers cardiovascular death in gout patients with established cardiovascular disease.",
+   "name_matches_source": true
+  },
+  {
+   "id": "18a93f20-151c-4f02-bcc2-8b99c1ed501c@20261130",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261130",
+   "name": "MEXILETINE HYDROCHLORIDE",
+   "facts": "Updated label for MEXILETINE HYDROCHLORIDE (REMEDYREPACK INC.). Boxed warning: BOXED WARNING WARNINGS Mortality In the National Heart, Lung and Blood Institute's Cardiac Arrhythmia Suppression Trial (CAST), a long-term, multicentered, randomized, double-blind study in patients with asymptomatic non-life-threatening ventricular arrhythmias who had a myocardial infarction more than six days but less than two years previously, an excessive mortality or non-fatal cardiac arrest rate (7.7%) was seen in patients treated with encainide or flecainide compared with that seen in pat",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=18a93f20-151c-4f02-bcc2-8b99c1ed501c",
+   "summary": "RemedyRepack Inc.'s MEXILETINE HYDROCHLORIDE label was updated, and its boxed warning covers mortality and non-fatal cardiac arrest findings from the CAST trial.",
+   "name_matches_source": true
+  }
+ ],
+ "why_it_matters": {
+  "text": "These updates are important for pharma labeling and safety monitoring because both products carry boxed warnings addressing serious cardiovascular risks and mortality [154ad94e-b775-4a10-ab0f-2874a0782db9@20261130, 18a93f20-151c-4f02-bcc2-8b99c1ed501c@20261130].",
+  "sources": [
+   {
+    "id": "154ad94e-b775-4a10-ab0f-2874a0782db9@20261130",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=154ad94e-b775-4a10-ab0f-2874a0782db9"
+   },
+   {
+    "id": "18a93f20-151c-4f02-bcc2-8b99c1ed501c@20261130",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=18a93f20-151c-4f02-bcc2-8b99c1ed501c"
+   }
+  ]
+ },
+ "checks": {
+  "lines": 2,
+  "linked_to_source": 2,
+  "name_matches_source": 2,
+  "dropped_unsourced": 0,
+  "missing_from_ai": 0,
+  "why_it_matters_cited": true
+ },
+ "cost": {
+  "tokens_in": 522,
+  "tokens_out": 427,
+  "usd": 0.00122,
+  "inr": 0.109
+ }
+}
