@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-08",
+ "mode": "Live run",
+ "run_at": "2026-12-08T01:08:03+00:00",
+ "trigger": "schedule",
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "items": [
+  {
+   "id": "D-0200-2027",
+   "kind": "Recall",
+   "date": "20261125",
+   "name": "Eugia US LLC",
+   "facts": "Class I recall by Eugia US LLC. Product: Vancomycin Hydrochloride for Injection USP, 1.25 g per vial, 30 mL vials, packaged in cartons of 10 x 1.25 g Single-Dose Vials, Rx only, Manufactured in India for Eugia US LLC, E Windsor, NJ, 08520 Carton: NDC 55150-471-10, Vial: NDC 55150-471-01. Reason: Presence of Particulate Matter: identified as glass. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0200-2027\"",
+   "summary": "Eugia US LLC is conducting an ongoing Class I recall for Vancomycin Hydrochloride for Injection due to glass particulate matter contamination.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0194-2027",
+   "kind": "Recall",
+   "date": "20261202",
+   "name": "Breckenridge Pharmaceutical, Inc.",
+   "facts": "Class II recall by Breckenridge Pharmaceutical, Inc.. Product: Propranolol Hydrochloride, 60 mg, Extended-Release Capsules, USP, 100-count bottles, Rx only, Manufactured by: Adare Pharmaceuticals Inc., Vandalia, OH 04377; Distributed by: Breckenridge Pharmaceutical, Inc., Berkeley Heights, NJ 07922. NDC: 51991-817-01. Reason: Presence of Foreign Substance: metal contamination identified as austenitic stainless steel. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0194-2027\"",
+   "summary": "Breckenridge Pharmaceutical, Inc. has an ongoing Class II recall for Propranolol Hydrochloride Extended-Release Capsules due to austenitic stainless steel metal contamination.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0195-2027",
+   "kind": "Recall",
+   "date": "20261202",
+   "name": "American Health Packaging",
+   "facts": "Class II recall by American Health Packaging. Product: Oxycodone Hydrochloride Tablets, USP, 5 mg, 100 Tablets per carton (10 x 10 unit dose blister cards), Rx Only, Distributed by: American Health Packaging, Columbus, Ohio 43217.  NDC Carton: 68084-354-01; NDC Blister Card: 68084-354-11. Reason: Defective Container: card seal defects (weak/nonexistent seals), leading to the tablets falling out of their cavities.. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0195-2027\"",
+   "summary": "American Health Packaging is recalling Oxycodone Hydrochloride Tablets under an ongoing Class II recall due to defective blister card seals.",
+   "name_matches_source": true
+  },
+  {
+   "id": "1bef7d8f-524b-4218-8fef-6c3f3628d33e@20261124",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261124",
+   "name": "Sirolimus",
+   "facts": "Updated label for Sirolimus (Major Pharmaceuticals). Boxed warning: WARNING: IMMUNOSUPPRESSION,USE IS NOT RECOMMENDED IN LIVER OR LUNG TRANSPLANT PATIENTS \u2022 Increased susceptibility to infection and the possible development of lymphoma and other malignancies may result from immunosuppression Increased susceptibility to infection and the possible development of lymphoma may result from immunosuppression. Only physicians experienced in immunosuppressive therapy and management of renal transplant patients should use sirolimus for prophylaxis of organ rejection in p",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1bef7d8f-524b-4218-8fef-6c3f3628d33e",
+   "summary": "The label for Sirolimus by Major Pharmaceuticals was updated, and its boxed warning covers immunosuppression and non-recommendation in liver or lung transplant patients.",
+   "name_matches_source": true
+  },
+  {
+   "id": "1e9d5093-fbfc-470a-8520-811c46a8870c@20261130",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261130",
+   "name": "Paclitaxel protein-bound particles for injectable suspension (albumin-bound)",
+   "facts": "Updated label for Paclitaxel protein-bound particles for injectable suspension (albumin-bound) (NorthStar Rx LLC). Boxed warning: WARNING: SEVERE MYELOSUPPRESSION Do not administer paclitaxel protein-bound particles for injectable suspension (albumin-bound) therapy to patients who have baseline neutrophil counts of less than 1,500 cells/mm 3 . [ see Contraindications (4) ]. Monitor for neutropenia, which may be severe and result in infection or sepsis, it is recommended that frequent [ see Warnings and Precautions (5.1, 5.3) ]. Perform frequent complete blood cell counts on all patients receiving paclitaxel protein-bound p",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e9d5093-fbfc-470a-8520-811c46a8870c",
+   "summary": "NorthStar Rx LLC updated the label for Paclitaxel protein-bound particles for injectable suspension, whose boxed warning covers severe myelosuppression.",
+   "name_matches_source": true
+  },
+  {
+   "id": "1f3c6cd9-36da-42f6-bf6c-33801a1adf8f@20261130",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261130",
+   "name": "Bupropion Hydrochloride XL",
+   "facts": "Updated label for Bupropion Hydrochloride XL (PD-Rx Pharmaceuticals, Inc.). Boxed warning: WARNING: SUICIDAL THOUGHTS AND BEHAVIORS WARNING: SUICIDAL THOUGHTS AND BEHAVIORS See full prescribing information for complete boxed warning. Increased risk of suicidal thinking and behavior in children, adolescents, and young adults taking antidepressants. ( 5.1 ) Monitor for worsening and emergence of suicidal thoughts and behaviors. ( 5.1 ) SUICIDALITY AND ANTIDEPRESSANT DRUGS Antidepressants increased the risk of suicidal thoughts and behavior in children, adolescents, and young adults in s",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f3c6cd9-36da-42f6-bf6c-33801a1adf8f",
+   "summary": "The label for Bupropion Hydrochloride XL by PD-Rx Pharmaceuticals, Inc. was updated, with a boxed warning covering suicidal thoughts and behaviors.",
+   "name_matches_source": true
+  }
+ ],
+ "why_it_matters": {
+  "text": "These updates highlight critical manufacturing quality and packaging defects prompting recalls in D-0200-2027, D-0194-2027, and D-0195-2027, alongside key safety labeling considerations.",
+  "sources": [
+   {
+    "id": "D-0200-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0200-2027\""
+   },
+   {
+    "id": "D-0194-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0194-2027\""
+   },
+   {
+    "id": "D-0195-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0195-2027\""
+   }
+  ]
+ },
+ "checks": {
+  "lines": 6,
+  "linked_to_source": 6,
+  "name_matches_source": 6,
+  "dropped_unsourced": 0,
+  "missing_from_ai": 0,
+  "why_it_matters_cited": true
+ },
+ "cost": {
+  "tokens_in": 1114,
+  "tokens_out": 570,
+  "usd": 0.00176,
+  "inr": 0.157
+ }
+}
