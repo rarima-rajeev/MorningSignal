@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-10",
+ "mode": "Live run",
+ "run_at": "2026-12-10T02:12:57+00:00",
+ "trigger": "schedule",
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "items": [
+  {
+   "id": "D-0194-2027",
+   "kind": "Recall",
+   "date": "20261202",
+   "name": "Breckenridge Pharmaceutical, Inc.",
+   "facts": "Class II recall by Breckenridge Pharmaceutical, Inc.. Product: Propranolol Hydrochloride, 60 mg, Extended-Release Capsules, USP, 100-count bottles, Rx only, Manufactured by: Adare Pharmaceuticals Inc., Vandalia, OH 04377; Distributed by: Breckenridge Pharmaceutical, Inc., Berkeley Heights, NJ 07922. NDC: 51991-817-01. Reason: Presence of Foreign Substance: metal contamination identified as austenitic stainless steel. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0194-2027\"",
+   "summary": "Breckenridge Pharmaceutical, Inc. is conducting an ongoing Class II recall of Propranolol Hydrochloride Extended-Release Capsules due to contamination with austenitic stainless steel.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0195-2027",
+   "kind": "Recall",
+   "date": "20261202",
+   "name": "American Health Packaging",
+   "facts": "Class II recall by American Health Packaging. Product: Oxycodone Hydrochloride Tablets, USP, 5 mg, 100 Tablets per carton (10 x 10 unit dose blister cards), Rx Only, Distributed by: American Health Packaging, Columbus, Ohio 43217.  NDC Carton: 68084-354-01; NDC Blister Card: 68084-354-11. Reason: Defective Container: card seal defects (weak/nonexistent seals), leading to the tablets falling out of their cavities.. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0195-2027\"",
+   "summary": "American Health Packaging has initiated an ongoing Class II recall for Oxycodone Hydrochloride Tablets because card seal defects allowed tablets to fall out.",
+   "name_matches_source": true
+  },
+  {
+   "id": "1989370f-68a6-6f22-e063-6394a90aacaf@20261203",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261203",
+   "name": "Natrience Broad Spectrum SPF 30",
+   "facts": "Updated label for Natrience Broad Spectrum SPF 30 (Sisel International, LLC). Boxed warning: Boxed Warnings For external use only. \u2022 Do not use on damaged or broken skin. \u2022 When using this product keep out of eyes. Rinse with water to remove. \u2022 Stop use and ask a doctor if rash occurs. \u2022 Keep out of reach of children. If product is swallowed, get medical help or contact a Poison Control Center right away.",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1989370f-68a6-6f22-e063-6394a90aacaf",
+   "summary": "The label was updated for Natrience Broad Spectrum SPF 30 by Sisel International, LLC, which carries a boxed warning covering external use restrictions and accidental ingestion.",
+   "name_matches_source": true
+  },
+  {
+   "id": "1a237198-ca24-4159-b570-b5a23c8e91b0@20261202",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261202",
+   "name": "Diclofenac sodium",
+   "facts": "Updated label for Diclofenac sodium (Ingenus Pharmaceuticals, LLC). Boxed warning: WARNING: RISK OF SERIOUS CARDIOVASCULAR AND GASTROINTESTINAL EVENTS Cardiovascular Thrombotic Events Nonsteroidal anti-inflammatory drugs (NSAIDs) cause an increased risk of serious cardiovascular thrombotic events, including myocardial infarction and stroke, which can be fatal. This risk may occur early in treatment and may increase with duration of use (see WARNINGS ). Diclofenac sodium extended-release tablets are contraindicated in the setting of coronary artery bypass graft (CABG) surgery (",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a237198-ca24-4159-b570-b5a23c8e91b0",
+   "summary": "Ingenus Pharmaceuticals, LLC updated its label for Diclofenac sodium, whose boxed warning covers risks of serious cardiovascular and gastrointestinal events.",
+   "name_matches_source": true
+  }
+ ],
+ "why_it_matters": {
+  "text": "Monitoring ongoing recalls for foreign metal contamination and packaging defects helps teams identify critical product quality and supply issues [D-0194-2027, D-0195-2027].",
+  "sources": [
+   {
+    "id": "D-0194-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0194-2027\""
+   },
+   {
+    "id": "D-0195-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0195-2027\""
+   }
+  ]
+ },
+ "checks": {
+  "lines": 4,
+  "linked_to_source": 4,
+  "name_matches_source": 4,
+  "dropped_unsourced": 0,
+  "missing_from_ai": 0,
+  "why_it_matters_cited": true
+ },
+ "cost": {
+  "tokens_in": 759,
+  "tokens_out": 334,
+  "usd": 0.00106,
+  "inr": 0.095
+ }
+}
