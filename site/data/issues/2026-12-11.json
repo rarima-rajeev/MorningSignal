@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-11",
+ "mode": "Live run",
+ "run_at": "2026-12-11T05:09:33+00:00",
+ "trigger": "schedule",
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "items": [
+  {
+   "id": "1e9d5093-fbfc-470a-8520-811c46a8870c@20261130",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261130",
+   "name": "Paclitaxel protein-bound particles for injectable suspension (albumin-bound)",
+   "facts": "Updated label for Paclitaxel protein-bound particles for injectable suspension (albumin-bound) (NorthStar Rx LLC). Boxed warning: WARNING: SEVERE MYELOSUPPRESSION Do not administer paclitaxel protein-bound particles for injectable suspension (albumin-bound) therapy to patients who have baseline neutrophil counts of less than 1,500 cells/mm 3 . [ see Contraindications (4) ]. Monitor for neutropenia, which may be severe and result in infection or sepsis, it is recommended that frequent [ see Warnings and Precautions (5.1, 5.3) ]. Perform frequent complete blood cell counts on all patients receiving paclitaxel protein-bound p",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e9d5093-fbfc-470a-8520-811c46a8870c",
+   "summary": "NorthStar Rx LLC updated the label for Paclitaxel protein-bound particles for injectable suspension, whose boxed warning covers severe myelosuppression.",
+   "name_matches_source": true
+  }
+ ],
+ "why_it_matters": {
+  "text": "This matters for pharma labeling and safety monitoring teams because updated labels for paclitaxel products highlight critical boxed warnings regarding severe myelosuppression and infection risks [1e9d5093-fbfc-470a-8520-811c46a8870c@20261130].",
+  "sources": [
+   {
+    "id": "1e9d5093-fbfc-470a-8520-811c46a8870c@20261130",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e9d5093-fbfc-470a-8520-811c46a8870c"
+   }
+  ]
+ },
+ "checks": {
+  "lines": 1,
+  "linked_to_source": 1,
+  "name_matches_source": 1,
+  "dropped_unsourced": 0,
+  "missing_from_ai": 0,
+  "why_it_matters_cited": true
+ },
+ "cost": {
+  "tokens_in": 362,
+  "tokens_out": 248,
+  "usd": 0.00073,
+  "inr": 0.065
+ }
+}
