@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-12",
+ "mode": "Live run",
+ "run_at": "2026-12-12T04:58:50+00:00",
+ "trigger": "schedule",
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "items": [
+  {
+   "id": "0a6b0659-6816-4f44-81bd-9bac4da5380d@20261130",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261130",
+   "name": "Oxycodone Hydrochloride",
+   "facts": "Updated label for Oxycodone Hydrochloride (American Health Packaging). Boxed warning: WARNING: SERIOUS AND LIFE-THREATENING RISKS FROM USE OF OXYCODONE HYDROCHLORIDE ORAL SOLUTION WARNING: SERIOUS AND LIFE-THREATENING RISKS FROM USE OF OXYCODONE HYDROCHLORIDE ORAL SOLUTION Risk of Medication Errors Ensure accuracy when prescribing, dispensing, and administering Oxycodone Hydrochloride Oral Solution. Dosing errors due to confusion between mg and mL, and other oxycodone hydrochloride oral solutions of different concentrations can result in accidental overdose and death [see Dosage ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a6b0659-6816-4f44-81bd-9bac4da5380d",
+   "summary": "The label for Oxycodone Hydrochloride by American Health Packaging was updated, and its boxed warning covers serious, life-threatening risks including medication errors.",
+   "name_matches_source": true
+  },
+  {
+   "id": "1553f7eb-d5a8-4274-9762-5bcc5ffcf809@20261201",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261201",
+   "name": "Tranexamic Acid",
+   "facts": "Updated label for Tranexamic Acid (XGen Pharmaceuticals DJB, Inc.). Boxed warning: WARNING: RISK OF MEDICATION ERRORS DUE TO INCORRECT ROUTE OF ADMINISTRATION Tranexamic acid injection is for intravenous use only. Serious, including fatal, adverse reactions including seizures and cardiac arrythmias have occurred when tranexamic acid injection was inadvertently administered via the neuraxial route [see Warnings and Precautions (5.1) ]. See full prescribing information for complete boxed warning. Tranexamic acid injection is for intravenous use only. Serious, including fatal, ad",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1553f7eb-d5a8-4274-9762-5bcc5ffcf809",
+   "summary": "The label for Tranexamic Acid by XGen Pharmaceuticals DJB, Inc. was updated, and its boxed warning covers the risk of medication errors from incorrect administration routes.",
+   "name_matches_source": true
+  }
+ ],
+ "why_it_matters": {
+  "text": "These labeling updates highlight critical safety warnings concerning medication errors for both oral and injectable formulations [0a6b0659-6816-4f44-81bd-9bac4da5380d@20261130, 1553f7eb-d5a8-4274-9762-5bcc5ffcf809@20261201].",
+  "sources": [
+   {
+    "id": "0a6b0659-6816-4f44-81bd-9bac4da5380d@20261130",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a6b0659-6816-4f44-81bd-9bac4da5380d"
+   },
+   {
+    "id": "1553f7eb-d5a8-4274-9762-5bcc5ffcf809@20261201",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1553f7eb-d5a8-4274-9762-5bcc5ffcf809"
+   }
+  ]
+ },
+ "checks": {
+  "lines": 2,
+  "linked_to_source": 2,
+  "name_matches_source": 2,
+  "dropped_unsourced": 0,
+  "missing_from_ai": 0,
+  "why_it_matters_cited": true
+ },
+ "cost": {
+  "tokens_in": 504,
+  "tokens_out": 406,
+  "usd": 0.00117,
+  "inr": 0.104
+ }
+}
