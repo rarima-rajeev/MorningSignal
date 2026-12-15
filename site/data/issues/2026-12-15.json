@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-15",
+ "mode": "Live run",
+ "run_at": "2026-12-15T09:21:50+00:00",
+ "trigger": "schedule",
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "items": [
+  {
+   "id": "D-0197-2027",
+   "kind": "Recall",
+   "date": "20261209",
+   "name": "Evaric Pharmaceuticals Inc.",
+   "facts": "Class II recall by Evaric Pharmaceuticals Inc.. Product: Pantoprazole Sodium Delayed Release Tablets, USP, 40 mg, 1000-count bottle, Rx only, Manufactured for: XL Care Pharmaceuticals, Inc. 242 South Culver Street, Suite 202, Lawrenceville, GA 30046. Manufactured by: Evaric Pharmaceuticals Inc., 155 Commerce Drive, Hauppauge, New York 11788, NDC 72865-230. Reason: Discoloration:Four market complaints received concerning unusual tablet appearance, including light-yellow tablets with lighter-colored spots and discoloration.. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0197-2027\"",
+   "summary": "Evaric Pharmaceuticals Inc. initiated a Class II recall of Pantoprazole Sodium Delayed Release Tablets due to market complaints of tablet discoloration.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0196-2027",
+   "kind": "Recall",
+   "date": "20261209",
+   "name": "Game Changer Products, LLC",
+   "facts": "Class I recall by Game Changer Products, LLC. Product: 10 Day Forecast, 3200mg per capsule, Dietary Supplement, packaged in cards of 1 to 2 capsules per card, sold in various box configurations,  UPC 1 91645 85271 7. Reason: Marketed Without an Approved NDA/ANDA: Tainted with sildenafil and acetaminophen.. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0196-2027\"",
+   "summary": "Game Changer Products, LLC conducted a Class I recall of dietary supplement 10 Day Forecast because it was tainted with sildenafil and acetaminophen.",
+   "name_matches_source": true
+  },
+  {
+   "id": "1583e691-5823-4a68-aafc-bf80b8854233@20261209",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261209",
+   "name": "Orthaphen",
+   "facts": "Updated label for Orthaphen (V2 Pharma, LLC). Boxed warning: WARNING: RISK OF SERIOUS CARDIOVASCULAR AND GASTROINTESTINAL EVENTS Cardiovascular Thrombotic Events Nonsteroidal anti-inflammatory drugs (NSAIDs) cause an increased risk of serious cardiovascular thrombotic events, including myocardial infarction and stroke, which can be fatal. This risk may occur early in treatment and may increase with duration of use [see Warnings and Precautions (5.1) ] . D iclofenac sodium topical solution is contraindicated in the setting of coronary artery bypass graft (",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1583e691-5823-4a68-aafc-bf80b8854233",
+   "summary": "The label for Orthaphen by V2 Pharma, LLC was updated, featuring a boxed warning that covers serious cardiovascular and gastrointestinal events.",
+   "name_matches_source": true
+  },
+  {
+   "id": "18c20201-ad92-40ac-8f99-6048c2d32c68@20261208",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261208",
+   "name": "Perphenazine",
+   "facts": "Updated label for Perphenazine (Bryant Ranch Prepack). Boxed warning: WARNING Increased Mortality in Elderly Patients with Dementia-Related Psychosis Elderly patients with dementia-related psychosis treated with antipsychotic drugs are at an increased risk of death. Analyses of seventeen placebo-controlled trials (modal duration of 10 weeks), largely in patients taking atypical antipsychotic drugs, revealed a risk of death in drug-treated patients of between 1.6 to 1.7 times the risk of death in placebo-treated patients. Over the course of a typical 10-week contro",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=18c20201-ad92-40ac-8f99-6048c2d32c68",
+   "summary": "Bryant Ranch Prepack updated the label for Perphenazine, which includes a boxed warning covering increased mortality in elderly patients with dementia-related psychosis.",
+   "name_matches_source": true
+  },
+  {
+   "id": "1b1e1578-3ff5-47a4-a53b-c19512d0f953@20261208",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261208",
+   "name": "Ibuprofen",
+   "facts": "Updated label for Ibuprofen (REMEDYREPACK INC.). Boxed warning: Cardiovascular Thrombotic Events Nonsteroidal anti-inflammatory drugs (NSAIDs) cause an increased risk of serious cardiovascular thrombotic events, including myocardial infarction and stroke, which can be fatal. This risk may occur early in treatment and may increase with duration of use. [See WARNINGS and PRECAUTIONS ]. Ibuprofen tablets are contraindicated in the setting of coronary artery bypass graft (CABG) surgery [see CONTRAINDICATIONS and WARNINGS ]. Gastrointestinal Risk NSAIDS cause an ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1b1e1578-3ff5-47a4-a53b-c19512d0f953",
+   "summary": "The label for Ibuprofen by REMEDYREPACK INC. was updated, with a boxed warning covering cardiovascular thrombotic events and gastrointestinal risk.",
+   "name_matches_source": true
+  },
+  {
+   "id": "1ce5786e-22e6-4afa-8052-6eababc6aa4e@20261208",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261208",
+   "name": "Venlafaxine",
+   "facts": "Updated label for Venlafaxine (REMEDYREPACK INC.). Boxed warning: WARNING: SUICIDALITY AND ANTIDEPRESSANT DRUGS Antidepressants increased the risk compared to placebo of suicidal thinking and behavior (suicidality) in children, adolescents, and young adults in short-term studies of Major Depressive Disorder (MDD) and other psychiatric disorders. Anyone considering the use of venlafaxine extended-release tablets or any other antidepressant in a child, adolescent, or young adult must balance this risk with the clinical need. Short-term studies did not show an in",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1ce5786e-22e6-4afa-8052-6eababc6aa4e",
+   "summary": "REMEDYREPACK INC. updated the Venlafaxine label, which contains a boxed warning covering suicidality and antidepressant drugs.",
+   "name_matches_source": true
+  }
+ ],
+ "why_it_matters": {
+  "text": "Product quality issues and unapproved drug adulteration drive ongoing recalls, while label updates track critical safety information across boxed warnings [D-0197-2027, D-0196-2027, 1583e691-5823-4a68-aafc-bf80b8854233@20261209, 18c20201-ad92-40ac-8f99-6048c2d32c68@20261208, 1b1e1578-3ff5-47a4-a53b-c19512d0f953@20261208, 1ce5786e-22e6-4afa-8052-6eababc6aa4e@20261208].",
+  "sources": [
+   {
+    "id": "D-0197-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0197-2027\""
+   },
+   {
+    "id": "D-0196-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0196-2027\""
+   },
+   {
+    "id": "1583e691-5823-4a68-aafc-bf80b8854233@20261209",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1583e691-5823-4a68-aafc-bf80b8854233"
+   },
+   {
+    "id": "18c20201-ad92-40ac-8f99-6048c2d32c68@20261208",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=18c20201-ad92-40ac-8f99-6048c2d32c68"
+   },
+   {
+    "id": "1b1e1578-3ff5-47a4-a53b-c19512d0f953@20261208",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1b1e1578-3ff5-47a4-a53b-c19512d0f953"
+   },
+   {
+    "id": "1ce5786e-22e6-4afa-8052-6eababc6aa4e@20261208",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1ce5786e-22e6-4afa-8052-6eababc6aa4e"
+   }
+  ]
+ },
+ "checks": {
+  "lines": 6,
+  "linked_to_source": 6,
+  "name_matches_source": 6,
+  "dropped_unsourced": 0,
+  "missing_from_ai": 0,
+  "why_it_matters_cited": true
+ },
+ "cost": {
+  "tokens_in": 1122,
+  "tokens_out": 944,
+  "usd": 0.0027,
+  "inr": 0.24
+ }
+}
