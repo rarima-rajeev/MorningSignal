@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-17",
+ "mode": "Live run",
+ "run_at": "2026-12-17T17:33:22+00:00",
+ "trigger": "schedule",
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "items": [
+  {
+   "id": "061b15d5-53d1-46ed-94c1-223fa736e74a@20261207",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261207",
+   "name": "Unnamed product",
+   "facts": "Updated label for Unnamed product (). Boxed warning: WARNING: RISK OF DRUG RESISTANCE WITH USE OF LENACAPAVIR FOR HIV-1 PRE-EXPOSURE PROPHYLAXIS (PrEP) IN UNDIAGNOSED HIV-1 INFECTION Individuals must be tested for HIV-1 infection prior to initiating LENACAPAVIR, and with each subsequent injection of LENACAPAVIR, using a test approved or cleared by the FDA for the diagnosis of acute or primary HIV-1 infection. Drug-resistant HIV-1 variants have been identified with use of LENACAPAVIR by individuals with undiagnosed HIV-1 infection. Do not initiate ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=061b15d5-53d1-46ed-94c1-223fa736e74a",
+   "summary": "The label for Unnamed product (lenacapavir) was updated, and its boxed warning covers the risk of drug resistance when used for HIV-1 pre-exposure prophylaxis in undiagnosed infection.",
+   "name_matches_source": true
+  },
+  {
+   "id": "0653b873-b74b-4ec6-b112-675760703d91@20261209",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261209",
+   "name": "Nabumetone",
+   "facts": "Updated label for Nabumetone (American Health Packaging). Boxed warning: Cardiovascular Thrombotic Events Nonsteroidal anti-inflammatory drugs (NSAIDs) cause an increased risk of serious cardiovascular thrombotic events, including myocardial infarction and stroke, which can be fatal. This risk may occur early in treatment and may increase with duration of use [see Warnings and Precautions ]. Nabumetone tablets are contraindicated in the setting of coronary artery bypass graft (CABG) surgery [see Contraindications and Warnings ]. Gastrointestinal Risk NSAIDs 1 cause a",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0653b873-b74b-4ec6-b112-675760703d91",
+   "summary": "American Health Packaging updated the label for nabumetone, which carries a boxed warning covering cardiovascular thrombotic events and gastrointestinal risk.",
+   "name_matches_source": true
+  },
+  {
+   "id": "10de1ea8-43ff-4c2d-9094-2ae4f07b7b6d@20261208",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261208",
+   "name": "Quetiapine Fumarate",
+   "facts": "Updated label for Quetiapine Fumarate (REMEDYREPACK INC.). Boxed warning: WARNING: INCREASED MORTALITY IN ELDERLY PATIENTS WITH DEMENTIA-RELATED PSYCHOSIS; and SUICIDAL THOUGHTS AND BEHAVIORS Increased Mortality in Elderly Patients with Dementia-Related Psychosis Elderly patients with dementia-related psychosis treated with antipsychotic drugs are at an increased risk of death [see Warnings and Precautions (5.1) ] . Quetiapine is not approved for the treatment of patients with dementia-related psychosis [see Warnings and Precautions (5.1) ] . Suicidal Thoughts and Beh",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10de1ea8-43ff-4c2d-9094-2ae4f07b7b6d",
+   "summary": "REMEDYREPACK INC. updated the label for quetiapine fumarate, which has a boxed warning covering increased mortality in elderly dementia-related psychosis patients and suicidal thoughts and behaviors.",
+   "name_matches_source": true
+  },
+  {
+   "id": "11e230ba-9fc6-417c-b5c3-8d08dbad10fd@20261211",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261211",
+   "name": "DICLOFENAC SODIUM",
+   "facts": "Updated label for DICLOFENAC SODIUM (A-S Medication Solutions). Boxed warning: WARNING: RISK OF SERIOUS CARDIOVASCULAR AND GASTROINTESTINAL EVENTS Cardiovascular Thrombotic Events \u2022 Nonsteroidal anti-inflammatory drugs (NSAIDs) cause an increased risk of serious cardiovascular thrombotic events, including myocardial infarction and stroke, which can be fatal. This risk may occur early in treatment and may increase with duration of use [see Warnings and Precautions ( 5.4 )] . \u2022 Diclofenac sodium gel is contraindicated in the setting of coronary artery bypass graft (CABG) sur",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=11e230ba-9fc6-417c-b5c3-8d08dbad10fd",
+   "summary": "A-S Medication Solutions updated the label for diclofenac sodium, which includes a boxed warning covering serious cardiovascular and gastrointestinal events.",
+   "name_matches_source": true
+  },
+  {
+   "id": "192725e9-e83e-1a36-33f2-abee55792ab3@20261216",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261216",
+   "name": "Vueway",
+   "facts": "Updated label for Vueway (BRACCO DIAGNOSTICS INC). Boxed warning: WARNING: RISK ASSOCIATED WITH INTRATHECAL USE and NEPHROGENIC SYSTEMIC FIBROSIS Risk Associated with Intrathecal Use Intrathecal administration of gadolinium-based contrast agents (GBCAs) can cause serious adverse reactions including death, coma, encephalopathy, and seizures. Vueway is not approved for intrathecal use [see Warnings and Precautions ( 5.1 )] . Nephrogenic Systemic Fibrosis GBCAs increase the risk for nephrogenic systemic fibrosis (NSF) among patients with impaired elimination of t",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=192725e9-e83e-1a36-33f2-abee55792ab3",
+   "summary": "BRACCO DIAGNOSTICS INC updated the label for Vueway, which features a boxed warning covering risks associated with intrathecal use and nephrogenic systemic fibrosis.",
+   "name_matches_source": true
+  },
+  {
+   "id": "1b0458ea-e718-4d48-ae55-ad9b4d863810@20261209",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261209",
+   "name": "Perampanel",
+   "facts": "Updated label for Perampanel (Sun Pharmaceutical Industries, Inc.). Boxed warning: WARNING: SERIOUS PSYCHIATRIC AND BEHAVIORAL REACTIONS Serious or life-threatening psychiatric and behavioral adverse reactions including aggression, hostility, irritability, anger, and homicidal ideation and threats have been reported in patients taking perampanel ( 5.1). These reactions occurred in patients with and without prior psychiatric history, prior aggressive behavior, or concomitant use of medications associated with hostility and aggression ( 5.1). Advise patients and caregivers to co",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1b0458ea-e718-4d48-ae55-ad9b4d863810",
+   "summary": "Sun Pharmaceutical Industries, Inc. updated the label for perampanel, which carries a boxed warning covering serious psychiatric and behavioral reactions.",
+   "name_matches_source": true
+  }
+ ],
+ "why_it_matters": {
+  "text": "Tracking these label updates is critical for pharma labeling and safety teams to maintain current awareness of documented risks across various therapeutic products (061b15d5-53d1-46ed-94c1-223fa736e74a@20261207, 0653b873-b74b-4ec6-b112-675760703d91@20261209, 10de1ea8-43ff-4c2d-9094-2ae4f07b7b6d@20261208, 11e230ba-9fc6-417c-b5c3-8d08dbad10fd@20261211, 192725e9-e83e-1a36-33f2-abee55792ab3@20261216, 1b0458ea-e718-4d48-ae55-ad9b4d863810@20261209).",
+  "sources": [
+   {
+    "id": "061b15d5-53d1-46ed-94c1-223fa736e74a@20261207",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=061b15d5-53d1-46ed-94c1-223fa736e74a"
+   },
+   {
+    "id": "0653b873-b74b-4ec6-b112-675760703d91@20261209",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0653b873-b74b-4ec6-b112-675760703d91"
+   },
+   {
+    "id": "10de1ea8-43ff-4c2d-9094-2ae4f07b7b6d@20261208",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10de1ea8-43ff-4c2d-9094-2ae4f07b7b6d"
+   },
+   {
+    "id": "11e230ba-9fc6-417c-b5c3-8d08dbad10fd@20261211",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=11e230ba-9fc6-417c-b5c3-8d08dbad10fd"
+   },
+   {
+    "id": "192725e9-e83e-1a36-33f2-abee55792ab3@20261216",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=192725e9-e83e-1a36-33f2-abee55792ab3"
+   },
+   {
+    "id": "1b0458ea-e718-4d48-ae55-ad9b4d863810@20261209",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1b0458ea-e718-4d48-ae55-ad9b4d863810"
+   }
+  ]
+ },
+ "checks": {
+  "lines": 6,
+  "linked_to_source": 6,
+  "name_matches_source": 6,
+  "dropped_unsourced": 0,
+  "missing_from_ai": 0,
+  "why_it_matters_cited": true
+ },
+ "cost": {
+  "tokens_in": 1240,
+  "tokens_out": 1153,
+  "usd": 0.00325,
+  "inr": 0.29
+ }
+}
