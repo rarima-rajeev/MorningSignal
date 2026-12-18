@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-18",
+ "mode": "Live run",
+ "run_at": "2026-12-18T17:17:39+00:00",
+ "trigger": "schedule",
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "items": [
+  {
+   "id": "028c0d6e-fb4c-4121-a8fb-340a2ef96371@20261215",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261215",
+   "name": "THYQUIDITY",
+   "facts": "Updated label for THYQUIDITY (Oliva Therapeutics, LLC). Boxed warning: WARNING: NOT FOR TREATMENT OF OBESITY OR FOR WEIGHT LOSS Thyroid hormones, including THYQUIDITY, either alone or with other therapeutic agents, should not be used for the treatment of obesity or for weight loss. In euthyroid patients, doses within the range of daily hormonal requirements are ineffective for weight reduction. Larger doses may produce serious or even life threatening manifestations of toxicity, particularly when given in association with sympathomimetic amines such as those used f",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=028c0d6e-fb4c-4121-a8fb-340a2ef96371",
+   "summary": "Oliva Therapeutics, LLC updated the label for THYQUIDITY, which includes a boxed warning that it is not for treatment of obesity or weight loss.",
+   "name_matches_source": true
+  },
+  {
+   "id": "09894a38-4e3a-475d-96cd-c6c8ed87869a@20261208",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261208",
+   "name": "Escitalopram Oxalate",
+   "facts": "Updated label for Escitalopram Oxalate (Amneal Pharmaceuticals LLC). Boxed warning: WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behaviors in pediatric and young adult patients in short-term studies . Closely monitor all antidepressant-treated patients for clinical worsening, and for emergence of suicidal thoughts and behaviors [see Warnings and Precautions (5.1) ] . Escitalopram oxalate is not approved for use in pediatric patients less than 7 years of age [see Use in Specific Populations (8.4) ] . WARNING: SUICIDAL THOUG",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=09894a38-4e3a-475d-96cd-c6c8ed87869a",
+   "summary": "Amneal Pharmaceuticals LLC updated the label for Escitalopram Oxalate, which contains a boxed warning regarding suicidal thoughts and behaviors.",
+   "name_matches_source": true
+  },
+  {
+   "id": "1004e77e-b572-4d39-8ddd-5325612dad7b@20261210",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261210",
+   "name": "Divalproex Sodium",
+   "facts": "Updated label for Divalproex Sodium (Cardinal Health 107, LLC). Boxed warning: WARNING: LIFE THREATENING ADVERSE REACTIONS Hepatotoxicity General Population: Hepatic failure resulting in fatalities has occurred in patients receiving valproate and its derivatives. These incidents usually have occurred during the first six months of treatment. Serious or fatal hepatotoxicity may be preceded by non-specific symptoms such as malaise, weakness, lethargy, facial edema, anorexia, and vomiting. In patients with epilepsy, a loss of seizure control may also occur. Patients should be",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1004e77e-b572-4d39-8ddd-5325612dad7b",
+   "summary": "Cardinal Health 107, LLC updated the label for Divalproex Sodium, which includes a boxed warning for life-threatening adverse reactions including hepatotoxicity.",
+   "name_matches_source": true
+  },
+  {
+   "id": "15c2afe3-3309-4abc-87d1-f3eab8d89b20@20261214",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261214",
+   "name": "Amitriptyline Hydrochloride",
+   "facts": "Updated label for Amitriptyline Hydrochloride (Preferred Pharmaceuticals Inc.). Boxed warning: Suicidality and Antidepressant Drugs: Antidepressants increased the risk compared to placebo of suicidal thinking and behavior (suicidality) in children, adolescents, and young adults in short-term studies of major depressive disorder (MDD) and other psychiatric disorders. Anyone considering the use of amitriptyline hydrochloride tablets or any other antidepressant in a child, adolescent, or young adult must balance this risk with the clinical need. Short-term studies did not show an increase in",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=15c2afe3-3309-4abc-87d1-f3eab8d89b20",
+   "summary": "Preferred Pharmaceuticals Inc. updated the label for Amitriptyline Hydrochloride, which features a boxed warning concerning suicidality and antidepressant drugs.",
+   "name_matches_source": true
+  },
+  {
+   "id": "161637d2-bc9d-4a2b-ad1f-6cc39ffd69ce@20261210",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261210",
+   "name": "Bupropion Hydrochloride SR",
+   "facts": "Updated label for Bupropion Hydrochloride SR (Radha Pharmaceuticals, Inc.). Boxed warning: WARNING: SUICIDAL THOUGHTS AND BEHAVIORS SUICIDALITY AND ANTIDEPRESSANT DRUGS Antidepressants increased the risk of suicidal thoughts and behavior in children, adolescents, and young adults in short-term trials. These trials did not show an increase in the risk of suicidal thoughts and behavior with antidepressant use in subjects over age 24; there was a reduction in risk with antidepressant use in subjects aged 65 and older [see Warnings and Precautions ( 5.1 )] . In patients of all ages who ar",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=161637d2-bc9d-4a2b-ad1f-6cc39ffd69ce",
+   "summary": "Radha Pharmaceuticals, Inc. updated the label for Bupropion Hydrochloride SR, which contains a boxed warning covering suicidal thoughts and behaviors.",
+   "name_matches_source": true
+  }
+ ],
+ "why_it_matters": {
+  "text": "These updates matter for pharma labeling and safety monitoring across products carrying boxed warnings for severe risks like suicidality, hepatotoxicity, and misuse for weight loss (028c0d6e-fb4c-4121-a8fb-340a2ef96371@20261215, 09894a38-4e3a-475d-96cd-c6c8ed87869a@20261208, 1004e77e-b572-4d39-8ddd-5325612dad7b@20261210, 15c2afe3-3309-4abc-87d1-f3eab8d89b20@20261214, 161637d2-bc9d-4a2b-ad1f-6cc39ffd69ce@20261210).",
+  "sources": [
+   {
+    "id": "028c0d6e-fb4c-4121-a8fb-340a2ef96371@20261215",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=028c0d6e-fb4c-4121-a8fb-340a2ef96371"
+   },
+   {
+    "id": "09894a38-4e3a-475d-96cd-c6c8ed87869a@20261208",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=09894a38-4e3a-475d-96cd-c6c8ed87869a"
+   },
+   {
+    "id": "1004e77e-b572-4d39-8ddd-5325612dad7b@20261210",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1004e77e-b572-4d39-8ddd-5325612dad7b"
+   },
+   {
+    "id": "15c2afe3-3309-4abc-87d1-f3eab8d89b20@20261214",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=15c2afe3-3309-4abc-87d1-f3eab8d89b20"
+   },
+   {
+    "id": "161637d2-bc9d-4a2b-ad1f-6cc39ffd69ce@20261210",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=161637d2-bc9d-4a2b-ad1f-6cc39ffd69ce"
+   }
+  ]
+ },
+ "checks": {
+  "lines": 5,
+  "linked_to_source": 5,
+  "name_matches_source": 5,
+  "dropped_unsourced": 0,
+  "missing_from_ai": 0,
+  "why_it_matters_cited": true
+ },
+ "cost": {
+  "tokens_in": 1034,
+  "tokens_out": 849,
+  "usd": 0.00243,
+  "inr": 0.217
+ }
+}
