@@ -1,0 +1,457 @@
+{
+ "date": "2026-12-22",
+ "mode": "Live run",
+ "run_at": "2026-12-22T18:39:28+00:00",
+ "trigger": "schedule",
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "items": [
+  {
+   "id": "D-0225-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cefdinir 300MG, capsules, 20-count bottle (NDC 67296-1216-2), Rx only, Manufactured by: Rising Health LLC, Saddlebrook NJ, 07663; Distributed by: Redpharm Drug, Eden Prairie, MN 55344.. Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0225-2027\"",
+   "summary": "EPM Packaging, Inc. recalled Cefdinir 300 mg capsules due to CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0213-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cefdinir, 300 mg capsules, 20 count, Rx only, Manufactured by: Alkem Laboratories Ltd, Mumbai, India; Distributed by: Northwind Pharmaceuticals, Indianapolis, IN; NDC: 82868-059-20. Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0213-2027\"",
+   "summary": "EPM Packaging, Inc. issued a Class II recall for Cefdinir 300 mg capsules due to CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0216-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cefadroxil, 500 mg capsules, 14 count bottle, Rx only, Manufactured By: Teva Pharmaceuticals Inc. North Wales, PA; Distributed by: Redpharm Drug INC, Eden Prairie, MN. (NDC 67296-2199-1). Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0216-2027\"",
+   "summary": "EPM Packaging, Inc. recalled Cefadroxil 500 mg capsules because of CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0218-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cefuroxime Axetil 500 mg, 14 tablets, Rx only, Mfg: Alkem Laboratories Ltd, India, Distributed by: Redpharm Drug, Eden Prairie, MN 55344, NDC 67296-2168-7. Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0218-2027\"",
+   "summary": "EPM Packaging, Inc. recalled Cefuroxime Axetil 500 mg tablets due to CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0208-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cefadroxil, 500 mg capsules, 20 count bottle, Rx only, Manufactured By: Lupin Limited Mandideep, India; Distributed by: Bryant Ranch, Burbank, CA 91504; NDC: 63629-9456-1.. Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0208-2027\"",
+   "summary": "EPM Packaging, Inc. initiated a recall for Cefadroxil 500 mg capsules citing CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0202-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "Granules Pharmaceuticals Inc.",
+   "facts": "Class II recall by Granules Pharmaceuticals Inc.. Product: Prazosin Hydrochloride Capsules, USP, 2 mg, a) 100 capsules (NDC 76282-722-01) and b) 1000 capsules (NDC 76282-722-10) per bottle, Rx only, manufactured by: Granules Pharmaceuticals Inc., Chantilly, VA 20151; Manufactured for: Exelan Pharmaceuticals Inc., Boca Raton, FL 33432.. Reason: CGMP Deviations; presence of Nitrosamine Drug Substance Related Impurity (NDSRI), N-nitroso-prazosin Impurity C, above the FDA acceptable intake limit.. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0202-2027\"",
+   "summary": "Granules Pharmaceuticals Inc. recalled Prazosin Hydrochloride Capsules, 2 mg, due to CGMP deviations and NDSRI impurity levels exceeding FDA limits.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0221-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cephalexin 500mg, capsules, packaged in a) 10-count bottle (NDC 82868-095-10); and b) 30-count bottle (NDC 82868-095-30).; Repackaged from: Ascend Laboratories, Distributed By: Northwind Pharmaceuticals, Indianapolis, IN 46203. Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0221-2027\"",
+   "summary": "EPM Packaging, Inc. recalled Cephalexin 500 mg capsules because of CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0207-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cefdinir, 300 mg capsules, 20 count, Rx only, Manufactured by: Alkem Laboratories Ltd, Mumbai, India; Distributed by: Bryant Ranch, Burbank, CA 91504, NDC: 63629-8968-01. Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0207-2027\"",
+   "summary": "EPM Packaging, Inc. recalled Cefdinir 300 mg capsules due to CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0199-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "NxStage Medical",
+   "facts": "Class II recall by NxStage Medical. Product: DELFLEX Peritoneal Dialysis Solution with 2.5% Dextrose, Low Magnesium/ Low Calcium and Attached stay\"safe Exchange Set, 2,500 mL Single dose bag, Sterile and Non-Pyrogenic, Rx only, CAT. NO. 054-25322. Fresenius Medical Care, Renal Therapies Group, LLC, Lawrence, MA 01843. NDC 46163-209-94. Reason: Lack of Assurance of Sterility: complaints have been received related to potential leaks from small perforations in the print area on the primary bag in the affected lots.. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0199-2027\"",
+   "summary": "NxStage Medical recalled DELFLEX Peritoneal Dialysis Solution 2,500 mL bags due to lack of sterility assurance from potential leak perforations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0217-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cefadroxil, 500 mg capsules, 20 count, Rx only, Manufactured By: Lupin Limited Manideep, India; Relabeled by: Proficient Rx LP, Thousand Oaks, CA, 91320. NDC 63187-883-20.. Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0217-2027\"",
+   "summary": "EPM Packaging, Inc. recalled Cefadroxil 500 mg capsules due to CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0222-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cephalexin 500mg, capsules, 28-count bottle, Rx only, Manufactured by: Aurobindo Pharma Limited, Hyderabad, 500 032, India, Distributed By: Redpharm Drug Eden Prairie, MN 55344, NDC: 67296-0246-5. Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0222-2027\"",
+   "summary": "EPM Packaging, Inc. recalled Cephalexin 500 mg capsules because of CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0220-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cephalexin 500mg, capsules, packaged in a) 12-count bottle (NDC 71335-2976-1); b) 14-count bottle (NDC 71335-2685-01); c) 20-count bottle (NDC 63629-5740-1); d) 21-count bottle (NDC 71335-2704-01); and e) 30-count bottle (NDC 63629-5742-01), Rx only,  Mfg by: Aurobindo Pharma LTD, Hyderabad-500 032 . Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0220-2027\"",
+   "summary": "EPM Packaging, Inc. recalled Cephalexin 500 mg capsules due to CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0198-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "NxStage Medical",
+   "facts": "Class II recall by NxStage Medical. Product: DELFLEX Peritoneal Dialysis Solution with 2.5% Dextrose, Low Magnesium/Low Calcium and Attached stay safe Exchange Set, 2,000 mL Single dose bag, Sterile and Non-Pyrogenic, Rx only, CAT. No. 054-20222.  Fresenius Medical Care, Renal Therapies Group, LLC, Lawrence, MA 01843. NDC: 46163-209-92. Reason: Lack of Assurance of Sterility: complaints have been received related to potential leaks from small perforations in the print area on the primary bag in the affected lots.. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0198-2027\"",
+   "summary": "NxStage Medical recalled DELFLEX Peritoneal Dialysis Solution 2,000 mL bags due to potential leaks causing a lack of sterility assurance.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0211-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cephalexin 500 mg, capsules packaged in a) 14 count bottle (NDC 71205-672-14); b) 15 count bottle (NDC 71205-672-15); c) 20 count bottle (NDC 71205-672-20); d) 28 count bottle (NDC 71205-672-28); e) 30 count bottle (NDC 71205-672-30); f) 40 count bottle (NDC 71205-672-40); Rx only, Manufactured By: . Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0211-2027\"",
+   "summary": "EPM Packaging, Inc. recalled Cephalexin 500 mg capsules due to CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0219-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cefuroxime Axetil 500 mg, 14 tablets, Rx only, Mfg: Rising Health LLC, Saddlebrook, NJ, 07663, Distributed by: Redpharm Drug, Eden Prairie, MN 55344, NDC 67296-2079-1. Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0219-2027\"",
+   "summary": "EPM Packaging, Inc. recalled Cefuroxime Axetil 500 mg tablets because of CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0215-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cefdinir, 300 mg capsules, packaged in a) 14 count bottle (NDC 67296-1448-7); b) 20 count bottle (NDC 67296-1448-2), Rx only, Manufactured by: Alkem Laboratories Ltd, India; Distributed by: Redpharm Drug, Eden Prairie, MN 55344.. Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0215-2027\"",
+   "summary": "EPM Packaging, Inc. recalled Cefdinir 300 mg capsules due to CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0212-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cephalexin 500 mg, capsules, packaged in a) 10-count bottle (NDC 67296-0976-1); b) 14-count bottle (NDC 67296-0976-5); c) 20-count bottle (NDC 67296-0976-2); d) 28-count bottle (NDC 67296-0976-6); e) 30-count bottle (NDC 67296-0976-3); and f) 40-count bottle (NDC 67296-0976-4). Rx only, Manufactured. Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0212-2027\"",
+   "summary": "EPM Packaging, Inc. recalled Cephalexin 500 mg capsules citing CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0230-2027",
+   "kind": "Recall",
+   "date": "20261209",
+   "name": "Bionpharma Inc.",
+   "facts": "Class III recall by Bionpharma Inc.. Product: Vitamin D (Ergocalciferol Capsules, USP), 1250 mcg, 100 count, Rx only, Manufactured for: Bionpharma Inc., Princeton, NJ, 08540, NDC 69452-151-20. Reason: Presence of Foreign Tablets/Capsules identified as valproic acid capsule. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0230-2027\"",
+   "summary": "Bionpharma Inc. recalled Ergocalciferol Capsules due to the presence of foreign valproic acid capsules.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0206-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cephalexin 500mg, capsules, packaged in a) 14-count bottle (NDC 63629-7743-01); b) 20-count bottle (NDC 63629-7742-01); c) 21-count bottle (NDC 63629-7629-01); d) 28-count bottle (NDC 63629-7740-01); e) 30-count bottle (NDC 63629-7618-01); and f) 40-count bottle (NDC 63629-7605-01); Rx only, Manufac. Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0206-2027\"",
+   "summary": "EPM Packaging, Inc. recalled Cephalexin 500 mg capsules due to CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0210-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cephalexin 500 mg, capsules packaged in a) 14 count bottle (NDC 53002-2182-2); b) 20 count bottle (NDC 53002-2182-3); c) 21 count bottle (NDC 53002-2182-4); d) 28 count bottle (NDC 53002-2182-5); e) 30 count (NDC 53002-2182-6); f) 40 count (NDC 53002-2182-9); Manufactured By: Alkem Laboratories LTD . Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0210-2027\"",
+   "summary": "EPM Packaging, Inc. recalled Cephalexin 500 mg capsules due to CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0209-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cephalexin 500 mg capsules packaged in a)10 count bottle (NDC 82868-057-10); b) 20 count bottle (NDC 82868-057-20); c) 21 count bottle (NDC 82868-057-21); d) 28 count bottles (NDC 82868-057-28); and e) 30 count bottle (NDC 82868-057-30); Repackaged from: Aurobindo Pharma USA; Distributed By: Northwi. Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0209-2027\"",
+   "summary": "EPM Packaging, Inc. recalled Cephalexin 500 mg capsules because of CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0203-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "Granules Pharmaceuticals Inc.",
+   "facts": "Class II recall by Granules Pharmaceuticals Inc.. Product: Prazosin Hydrochloride Capsules, USP, 5 mg, a) 100 capsules (NDC 76282-723-01) and b) 250 capsules (NDC 76282-723-25) per bottle, Rx only, manufactured by: Granules Pharmaceuticals Inc., Chantilly, VA 20151; Manufactured for: Exelan Pharmaceuticals Inc., Boca Raton, FL 33432.. Reason: CGMP Deviations; presence of Nitrosamine Drug Substance Related Impurity (NDSRI), N-nitroso-prazosin Impurity C, above the FDA acceptable intake limit.. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0203-2027\"",
+   "summary": "Granules Pharmaceuticals Inc. recalled Prazosin Hydrochloride Capsules, 5 mg, for CGMP deviations and elevated NDSRI impurity levels.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0205-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "Golden State Medical Supply Inc.",
+   "facts": "Class II recall by Golden State Medical Supply Inc.. Product: Ibuprofen Tablets, USP 800 mg, 500-count bottle, Rx Only, Marketed by GSMS, Incorporated, Camarillo, CA 93012 USA, NDC 51407-841-05. Reason: Presence of Foreign Substance: aluminum particulate contamination localized on the surface of the tablets.. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0205-2027\"",
+   "summary": "Golden State Medical Supply Inc. recalled Ibuprofen Tablets, 800 mg, due to localized surface aluminum particulate contamination.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0204-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "BioMed Laboratories, LLC.",
+   "facts": "Class II recall by BioMed Laboratories, LLC.. Product: Anecream5 Lidocaine 5% Anorectal Cream, Net Wt. 30 grams, Dist by: Focus Health Group 5802 Kingston Pike, Knoxville TN 37919, NDC 24357-702-30. Reason: Stability Data Does Not Support Expiry. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0204-2027\"",
+   "summary": "BioMed Laboratories, LLC recalled Anecream5 Lidocaine 5% Anorectal Cream because stability data does not support its expiry.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0214-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cefdinir, 300 mg capsules, packaged in a) 14 count bottle (NDC 71205-224-14); b) 20 count bottle (NDC 71205-224-20), Rx only; Relabeled by: Proficient Rx LP, Thousand Oaks, CA 91320; Distributed by Rising Health LLC, Saddlebrook , NJ 07663. Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0214-2027\"",
+   "summary": "EPM Packaging, Inc. recalled Cefdinir 300 mg capsules due to CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0227-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cefadroxil, 500 mg capsules, packaged in a) 14 count bottle (NDC 67296-0491-2); b) 20 count bottle (NDC 67296-0491-1) , Rx only, Manufactured By: Lupin Limited Mandideep 462 046  India; Distributed By: Redpharm Drug, Eden Prairie, MN 55344. Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0227-2027\"",
+   "summary": "EPM Packaging, Inc. recalled Cefadroxil 500 mg capsules because of CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0223-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cephalexin 500mg, capsules, packaged in a) 14-count bottle (NDC 67296-0037-4); and b) 28-count bottle (NDC 67296-0037-7).Rx only, Mfg: Teva Pharmaceuticals USA Inc, North Wales PA 19454, Distributed by: Redpharm Drug, Eden Prairie, MS 55344.. Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0223-2027\"",
+   "summary": "EPM Packaging, Inc. recalled Cephalexin 500 mg capsules due to CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0201-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "Kobayashi America Manufacturing, LLC",
+   "facts": "Class II recall by Kobayashi America Manufacturing, LLC. Product: Psoriasin Deep Moisturizing Ointment, (Extra Strength with Coal Tar 2%), Net Wt 4.2 OZ (119 g),  Dist: Kobayashi Consumer Products, LCC, PO Box 1191, Dayton, GA 30722, (119) NDC 52389-752-02.. Reason: cGMP regulations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0201-2027\"",
+   "summary": "Kobayashi America Manufacturing, LLC recalled Psoriasin Deep Moisturizing Ointment due to cGMP regulations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0224-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cefdinir 300MG, capsules, 20-count bottle, Rx only, Manufactured by Alkem Laboratories, Relabeled by: Proficient Rx LP, Thousand Oaks, CA, 91320, NDC 71205-576-20. Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0224-2027\"",
+   "summary": "EPM Packaging, Inc. recalled Cefdinir 300 mg capsules due to CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "D-0226-2027",
+   "kind": "Recall",
+   "date": "20261216",
+   "name": "EPM Packaging, Inc.",
+   "facts": "Class II recall by EPM Packaging, Inc.. Product: Cefdinir 300MG, capsules, 20-count bottle (NDC 67296-0526-4), Rx only, Manufactured by: Aurobindo Pharma LTD, Hyderabad-500 032 India; Distributed by: Redpharm Drug, Eden Prairie, MN 55344.. Reason: CGMP Deviations. Status: Ongoing.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0226-2027\"",
+   "summary": "EPM Packaging, Inc. recalled Cefdinir 300 mg capsules citing CGMP deviations.",
+   "name_matches_source": true
+  },
+  {
+   "id": "007bf37f-0e46-426a-ac8c-be63d4b7414c@20261216",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261216",
+   "name": "Tramadol Hydrochloride",
+   "facts": "Updated label for Tramadol Hydrochloride (Unichem Pharmaceuticals (USA), Inc.). Boxed warning: WARNING: SERIOUS AND LIFE-THREATENING RISKS FROM USE OF TRAMADOL HYDROCHLORIDE TABLETS ADDICTION, ABUSE AND MISUSE Because the use of tramadol hydrochloride tablets exposes patients and other users to the risks of opioid addiction, abuse, and misuse, which can lead to overdose and death, assess each patient's risk prior to prescribing and reassess all patients regularly for the development of these behaviors and conditions [see Warnings and Precautions ( 5.1 )] . LIFE-THREATENING RESPIRATORY DEP",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=007bf37f-0e46-426a-ac8c-be63d4b7414c",
+   "summary": "The Tramadol Hydrochloride label was updated; its boxed warning covers risks of addiction, abuse, misuse, overdose, and life-threatening respiratory depression.",
+   "name_matches_source": true
+  },
+  {
+   "id": "06f66e98-e6ee-4538-9506-6c1282cc14c1@20261210",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261210",
+   "name": "DESCOVY",
+   "facts": "Updated label for DESCOVY (Gilead Sciences, Inc.). Boxed warning: WARNING: POST-TREATMENT ACUTE EXACERBATION OF HEPATITIS B and RISK OF DRUG RESISTANCE WITH USE OF DESCOVY FOR HIV-1 PRE-EXPOSURE PROPHYLAXIS (PrEP) IN UNDIAGNOSED EARLY HIV-1 INFECTION Severe acute exacerbations of hepatitis B (HBV) have been reported in individuals with HBV who have discontinued products containing emtricitabine (FTC) and/or tenofovir disoproxil fumarate (TDF) and may occur with discontinuation of DESCOVY. Hepatic function should be monitored closely with both clinical and labo",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=06f66e98-e6ee-4538-9506-6c1282cc14c1",
+   "summary": "The DESCOVY label was updated; its boxed warning covers post-treatment acute exacerbation of hepatitis B and HIV-1 PrEP drug resistance.",
+   "name_matches_source": true
+  },
+  {
+   "id": "0ccee1ed-3d7c-452b-9519-c1ddb92893df@20261216",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261216",
+   "name": "Carbamazepine",
+   "facts": "Updated label for Carbamazepine (Bryant Ranch Prepack). Boxed warning: WARNING SERIOUS DERMATOLOGIC REACTIONS AND HLA-B*1502 ALLELE SERIOUS AND SOMETIMES FATAL DERMATOLOGIC REACTIONS, INCLUDING TOXIC EPIDERMAL NECROLYSIS (TEN) AND STEVENS-JOHNSON SYNDROME (SJS), HAVE BEEN REPORTED DURING TREATMENT WITH CARBAMAZEPINE. THESE REACTIONS ARE ESTIMATED TO OCCUR IN 1 TO 6 PER 10,000 NEW USERS IN COUNTRIES WITH MAINLY CAUCASIAN POPULATIONS, BUT THE RISK IN SOME ASIAN COUNTRIES IS ESTIMATED TO BE ABOUT 10 TIMES HIGHER. STUDIES IN PATIENTS OF CHINESE ANCESTRY HAVE FOUND A ST",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0ccee1ed-3d7c-452b-9519-c1ddb92893df",
+   "summary": "The Carbamazepine label was updated; its boxed warning covers serious, potentially fatal dermatologic reactions including TEN and SJS associated with HLA-B*1502.",
+   "name_matches_source": true
+  },
+  {
+   "id": "118320de-0632-4139-8b13-7428b41da0ac@20261216",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261216",
+   "name": "Paroxetine",
+   "facts": "Updated label for Paroxetine (NorthStar Rx LLC). Boxed warning: WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behaviors in pediatric and young adult patients in short-term studies. Closely monitor all antidepressant-treated patients for clinical worsening, and for emergence of suicidal thoughts and behaviors [see Warnings and Precautions (5.1) ]. Paroxetine is not approved for use in pediatric patients [see Use in Specific Populations (8.4) ]. WARNING: SUICIDAL THOUGHTS AND BEHAVIORS See full prescribing",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=118320de-0632-4139-8b13-7428b41da0ac",
+   "summary": "The Paroxetine label was updated; its boxed warning covers increased risks of suicidal thoughts and behaviors in pediatric and young adult patients.",
+   "name_matches_source": true
+  }
+ ],
+ "why_it_matters": {
+  "text": "Extensive recalls of multiple oral antibiotics by EPM Packaging, Inc. due to CGMP deviations create significant product quality and supply chain concerns across healthcare channels [D-0206-2027, D-0207-2027, D-0208-2027, D-0209-2027, D-0210-2027, D-0211-2027, D-0212-2027, D-0213-2027, D-0214-2027, D-0215-2027, D-0216-2027, D-0217-2027, D-0218-2027, D-0219-2027, D-0220-2027, D-0221-2027, D-0222-2027, D-0223-2027, D-0224-2027, D-0225-2027, D-0226-2027, D-0227-2027].",
+  "sources": [
+   {
+    "id": "D-0206-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0206-2027\""
+   },
+   {
+    "id": "D-0207-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0207-2027\""
+   },
+   {
+    "id": "D-0208-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0208-2027\""
+   },
+   {
+    "id": "D-0209-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0209-2027\""
+   },
+   {
+    "id": "D-0210-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0210-2027\""
+   },
+   {
+    "id": "D-0211-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0211-2027\""
+   },
+   {
+    "id": "D-0212-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0212-2027\""
+   },
+   {
+    "id": "D-0213-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0213-2027\""
+   },
+   {
+    "id": "D-0214-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0214-2027\""
+   },
+   {
+    "id": "D-0215-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0215-2027\""
+   },
+   {
+    "id": "D-0216-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0216-2027\""
+   },
+   {
+    "id": "D-0217-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0217-2027\""
+   },
+   {
+    "id": "D-0218-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0218-2027\""
+   },
+   {
+    "id": "D-0219-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0219-2027\""
+   },
+   {
+    "id": "D-0220-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0220-2027\""
+   },
+   {
+    "id": "D-0221-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0221-2027\""
+   },
+   {
+    "id": "D-0222-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0222-2027\""
+   },
+   {
+    "id": "D-0223-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0223-2027\""
+   },
+   {
+    "id": "D-0224-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0224-2027\""
+   },
+   {
+    "id": "D-0225-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0225-2027\""
+   },
+   {
+    "id": "D-0226-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0226-2027\""
+   },
+   {
+    "id": "D-0227-2027",
+    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0227-2027\""
+   }
+  ]
+ },
+ "checks": {
+  "lines": 34,
+  "linked_to_source": 34,
+  "name_matches_source": 34,
+  "dropped_unsourced": 0,
+  "missing_from_ai": 0,
+  "why_it_matters_cited": true
+ },
+ "cost": {
+  "tokens_in": 5129,
+  "tokens_out": 2666,
+  "usd": 0.0082,
+  "inr": 0.73
+ }
+}
