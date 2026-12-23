@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-23",
+ "mode": "Live run",
+ "run_at": "2026-12-23T18:34:43+00:00",
+ "trigger": "schedule",
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "items": [
+  {
+   "id": "0354a7f5-5917-44dc-9963-411104008cb5@20261217",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261217",
+   "name": "MINOXIDIL",
+   "facts": "Updated label for MINOXIDIL (Sun Pharmaceutical Industries, Inc.). Boxed warning: WARNINGS Minoxidil tablets contain the powerful antihypertensive agent, minoxidil, which may produce serious adverse effects. It can cause pericardial effusion, occasionally progressing to tamponade, and angina pectoris may be exacerbated. Minoxidil should be reserved for hypertensive patients who do not respond adequately to maximum therapeutic doses of a diuretic and two other antihypertensive agents. In experimental animals, minoxidil caused several kinds of myocardial lesions as well as othe",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0354a7f5-5917-44dc-9963-411104008cb5",
+   "summary": "The label for Sun Pharmaceutical Industries, Inc.'s minoxidil was updated; its boxed warning covers serious adverse effects including pericardial effusion, tamponade, and exacerbated angina pectoris.",
+   "name_matches_source": true
+  },
+  {
+   "id": "04bf8a16-218a-c648-e063-6294a90a1afb@20261216",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261216",
+   "name": "Prochlorperazine Maleate",
+   "facts": "Updated label for Prochlorperazine Maleate (Northstar Rx LLC). Boxed warning: BOXED WARNING WARNING Increased Mortality in Elderly Patients with Dementia-Related Psychosis Elderly patients with dementia-related psychosis treated with antipsychotic drugs are at an increased risk of death. Analyses of seventeen placebo-controlled trials (modal duration of 10 weeks), largely in patients taking atypical antipsychotic drugs, revealed a risk of death in drug- treated patients of between 1.6 to 1.7 times the risk of death in placebo-treated patients. Over the course of a typical",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=04bf8a16-218a-c648-e063-6294a90a1afb",
+   "summary": "Northstar Rx LLC updated its prochlorperazine maleate label, which includes a boxed warning covering increased mortality in elderly patients with dementia-related psychosis.",
+   "name_matches_source": true
+  },
+  {
+   "id": "0c8a07a4-5762-eaf4-e063-6394a90a54ff@20261216",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261216",
+   "name": "Estradiol",
+   "facts": "Updated label for Estradiol (NorthStar Rx LLC). Boxed warning: BOXED WARNING WARNING: ENDOMETRIAL CANCER, CARDIOVASCULAR DISORDERS, PROBABLE DEMENTIA and BREAST CANCER Estrogen-Alone Therapy Endometrial Cancer There is an increased risk of endometrial cancer in a woman with a uterus who uses unopposed estrogens. Adding a progestogen to estrogen therapy has been shown to reduce the risk of endometrial hyperplasia, which may be a precursor to endometrial cancer. Perform adequate diagnostic measures, including directed or random endometrial sampling when indic",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c8a07a4-5762-eaf4-e063-6394a90a54ff",
+   "summary": "The label for NorthStar Rx LLC's estradiol was updated, featuring a boxed warning covering endometrial cancer, cardiovascular disorders, probable dementia, and breast cancer.",
+   "name_matches_source": true
+  }
+ ],
+ "why_it_matters": {
+  "text": "Tracking label updates and their boxed warnings across these medications is critical for maintaining accurate product labeling and monitoring drug safety profiles (0354a7f5-5917-44dc-9963-411104008cb5@20261217, 04bf8a16-218a-c648-e063-6294a90a1afb@20261216, 0c8a07a4-5762-eaf4-e063-6394a90a54ff@20261216).",
+  "sources": [
+   {
+    "id": "0354a7f5-5917-44dc-9963-411104008cb5@20261217",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0354a7f5-5917-44dc-9963-411104008cb5"
+   },
+   {
+    "id": "04bf8a16-218a-c648-e063-6294a90a1afb@20261216",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=04bf8a16-218a-c648-e063-6294a90a1afb"
+   },
+   {
+    "id": "0c8a07a4-5762-eaf4-e063-6394a90a54ff@20261216",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c8a07a4-5762-eaf4-e063-6394a90a54ff"
+   }
+  ]
+ },
+ "checks": {
+  "lines": 3,
+  "linked_to_source": 3,
+  "name_matches_source": 3,
+  "dropped_unsourced": 0,
+  "missing_from_ai": 0,
+  "why_it_matters_cited": true
+ },
+ "cost": {
+  "tokens_in": 672,
+  "tokens_out": 618,
+  "usd": 0.00175,
+  "inr": 0.155
+ }
+}
