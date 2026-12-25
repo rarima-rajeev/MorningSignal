@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-25",
+ "mode": "Live run",
+ "run_at": "2026-12-25T18:14:16+00:00",
+ "trigger": "schedule",
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "items": [
+  {
+   "id": "034d0459-2721-48a2-a240-007a84106536@20261214",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261214",
+   "name": "Trazodone Hydrochloride",
+   "facts": "Updated label for Trazodone Hydrochloride (Cardinal Health 107, LLC). Boxed warning: WARNING: SUICIDAL THOUGHTS and BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behaviors in pediatric and young adult patients in short-term studies. Closely monitor all antidepressant-treated patients for clinical worsening, and for emergence of suicidal thoughts and behaviors [see Warnings and Precautions (5.1) ] . Trazodone is not approved for use in pediatric patients [see Use in Specific Populations (8.4) ] . WARNING: SUICIDAL THOUGHTS and BEHAVIORS See full prescribin",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=034d0459-2721-48a2-a240-007a84106536",
+   "summary": "The label for Cardinal Health 107, LLC's Trazodone Hydrochloride was updated, and its boxed warning covers suicidal thoughts and behaviors.",
+   "name_matches_source": true
+  },
+  {
+   "id": "06710aef-2631-4925-8e9e-33bae84b5912@20261218",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261218",
+   "name": "Ibuprofen",
+   "facts": "Updated label for Ibuprofen (Preferred Pharmaceuticals Inc.). Boxed warning: BOXED WARNING Cardiovascular Thrombotic Events Nonsteroidal anti-inflammatory drugs (NSAIDs) cause an increased risk of serious cardiovascular thrombotic events, including myocardial infarction and stroke, which can be fatal. This risk may occur early in treatment and may increase with duration of use (see WARNINGS and PRECAUTIONS ). Ibuprofen tablets is contraindicated in the setting of coronary artery bypass graft (CABG) surgery (see CONTRAINDICATIONS and WARNINGS) . Gastrointestinal Risk NSAI",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=06710aef-2631-4925-8e9e-33bae84b5912",
+   "summary": "Preferred Pharmaceuticals Inc. updated its Ibuprofen label, which includes a boxed warning covering cardiovascular thrombotic events and gastrointestinal risk.",
+   "name_matches_source": true
+  },
+  {
+   "id": "069e6828-e599-4614-9645-9cf1382ac93e@20261218",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261218",
+   "name": "Bupropion hydrochloride",
+   "facts": "Updated label for Bupropion hydrochloride (Preferred Pharmaceuticals Inc.). Boxed warning: WARNING: SUICIDAL THOUGHTS AND BEHAVIORS SUICIDALITY AND ANTIDEPRESSANT DRUGS Antidepressants increased the risk of suicidal thoughts and behavior in children, adolescents, and young adults in short-term trials. These trials did not show an increase in the risk of suicidal thoughts and behavior with antidepressant use in subjects aged 65 and older [see Warnings and Precautions (5.1) ] . In patients of all ages who are started on antidepressant therapy, monitor closely for worsening, and for emer",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=069e6828-e599-4614-9645-9cf1382ac93e",
+   "summary": "The label for Preferred Pharmaceuticals Inc.'s Bupropion hydrochloride was updated, featuring a boxed warning covering suicidal thoughts and behaviors.",
+   "name_matches_source": true
+  },
+  {
+   "id": "09077ad6-85b1-4ec6-832a-19f4b8a89521@20261222",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261222",
+   "name": "VORTIOXETINE",
+   "facts": "Updated label for VORTIOXETINE (Alembic Pharmaceuticals Inc.). Boxed warning: WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behavior in pediatric and young adult patients in short-term studies. Closely monitor all antidepressant-treated patients for clinical worsening, and for emergence of suicidal thoughts and behaviors [see Warnings and Precautions (5.1)]. Vortioxetine tablets are not approved for use in pediatric patients [see Use in Specific Populations (8.4)]. WARNING: SUICIDAL THOUGHTS AND BEHAVIORS See full pre",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=09077ad6-85b1-4ec6-832a-19f4b8a89521",
+   "summary": "Alembic Pharmaceuticals Inc. updated the label for Vortioxetine, which includes a boxed warning covering suicidal thoughts and behaviors.",
+   "name_matches_source": true
+  },
+  {
+   "id": "0bbee292-0fba-4606-9c8e-4723742682c0@20261221",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261221",
+   "name": "CLOMIPRAMINE HYDROCHLORIDE",
+   "facts": "Updated label for CLOMIPRAMINE HYDROCHLORIDE (Micro Labs Limited). Boxed warning: Suicidality and Antidepressant Drugs Antidepressants increased the risk compared to placebo of suicidal thinking and behavior (suicidality) in children, adolescents, and young adults in short-term studies of major depressive disorder (MDD) and other psychiatric disorders. Anyone considering the use of clomipramine hydrochloride or any other antidepressant in a child, adolescent, or young adult must balance this risk with the clinical need. Short-term studies did not show an increase in the risk ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0bbee292-0fba-4606-9c8e-4723742682c0",
+   "summary": "The label for Micro Labs Limited's Clomipramine Hydrochloride was updated, featuring a boxed warning covering suicidality and antidepressant drugs.",
+   "name_matches_source": true
+  },
+  {
+   "id": "0c8a07a4-5762-eaf4-e063-6394a90a54ff@20261221",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261221",
+   "name": "Estradiol",
+   "facts": "Updated label for Estradiol (NorthStar Rx LLC). Boxed warning: BOXED WARNING WARNING: ENDOMETRIAL CANCER, CARDIOVASCULAR DISORDERS, PROBABLE DEMENTIA and BREAST CANCER Estrogen-Alone Therapy Endometrial Cancer There is an increased risk of endometrial cancer in a woman with a uterus who uses unopposed estrogens. Adding a progestogen to estrogen therapy has been shown to reduce the risk of endometrial hyperplasia, which may be a precursor to endometrial cancer. Perform adequate diagnostic measures, including directed or random endometrial sampling when indic",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c8a07a4-5762-eaf4-e063-6394a90a54ff",
+   "summary": "NorthStar Rx LLC updated its Estradiol label, which carries a boxed warning covering endometrial cancer, cardiovascular disorders, probable dementia, and breast cancer.",
+   "name_matches_source": true
+  }
+ ],
+ "why_it_matters": {
+  "text": "Tracking updated labels is critical for safety and labeling oversight across products with boxed warnings such as Ibuprofen and Estradiol [06710aef-2631-4925-8e9e-33bae84b5912@20261218, 0c8a07a4-5762-eaf4-e063-6394a90a54ff@20261221].",
+  "sources": [
+   {
+    "id": "06710aef-2631-4925-8e9e-33bae84b5912@20261218",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=06710aef-2631-4925-8e9e-33bae84b5912"
+   },
+   {
+    "id": "0c8a07a4-5762-eaf4-e063-6394a90a54ff@20261221",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c8a07a4-5762-eaf4-e063-6394a90a54ff"
+   }
+  ]
+ },
+ "checks": {
+  "lines": 6,
+  "linked_to_source": 6,
+  "name_matches_source": 6,
+  "dropped_unsourced": 0,
+  "missing_from_ai": 0,
+  "why_it_matters_cited": true
+ },
+ "cost": {
+  "tokens_in": 1235,
+  "tokens_out": 775,
+  "usd": 0.00231,
+  "inr": 0.205
+ }
+}
