@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-28",
+ "mode": "Live run",
+ "run_at": "2026-12-28T21:54:51+00:00",
+ "trigger": "schedule",
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "items": [
+  {
+   "id": "067e260c-dc47-4957-a9ff-5a79f17b4ca0@20261222",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261222",
+   "name": "levofloxacin",
+   "facts": "Updated label for levofloxacin (Preferred Pharmaceuticals Inc.). Boxed warning: WARNING: SERIOUS ADVERSE REACTIONS INCLUDING TENDINITIS, TENDON RUPTURE, PERIPHERAL NEUROPATHY, CENTRAL NERVOUS SYSTEM EFFECTS AND EXACERBATION OF MYASTHENIA GRAVIS WARNING: SERIOUS ADVERSE REACTIONS INCLUDING TENDINITIS, TENDON RUPTURE, PERIPHERAL NEUROPATHY, CENTRAL NERVOUS SYSTEM EFFECTS AND EXACERBATION OF MYASTHENIA GRAVIS See full prescribing information for complete boxed warning. Fluoroquinolones, including levofloxacin, have been associated with disabling and potentially irreversible se",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=067e260c-dc47-4957-a9ff-5a79f17b4ca0",
+   "summary": "The drug label for Preferred Pharmaceuticals Inc.'s levofloxacin was updated, and its boxed warning covers serious adverse reactions including tendinitis, tendon rupture, peripheral neuropathy, central nervous system effects, and myasthenia gravis exacerbation.",
+   "name_matches_source": true
+  }
+ ],
+ "why_it_matters": {
+  "text": "This labeling update is critical for safety monitoring regarding serious adverse reactions associated with levofloxacin [067e260c-dc47-4957-a9ff-5a79f17b4ca0@20261222].",
+  "sources": [
+   {
+    "id": "067e260c-dc47-4957-a9ff-5a79f17b4ca0@20261222",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=067e260c-dc47-4957-a9ff-5a79f17b4ca0"
+   }
+  ]
+ },
+ "checks": {
+  "lines": 1,
+  "linked_to_source": 1,
+  "name_matches_source": 1,
+  "dropped_unsourced": 0,
+  "missing_from_ai": 0,
+  "why_it_matters_cited": true
+ },
+ "cost": {
+  "tokens_in": 362,
+  "tokens_out": 252,
+  "usd": 0.00074,
+  "inr": 0.066
+ }
+}
