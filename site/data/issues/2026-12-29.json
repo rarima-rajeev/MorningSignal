@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-29",
+ "mode": "Live run",
+ "run_at": "2026-12-29T19:32:21+00:00",
+ "trigger": "schedule",
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "items": [
+  {
+   "id": "0339e27d-3dbf-4c37-a14e-f53557c08e19@20261223",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261223",
+   "name": "Divalproex Sodium",
+   "facts": "Updated label for Divalproex Sodium (REMEDYREPACK INC.). Boxed warning: WARNING: LIFE THREATENING ADVERSE REACTIONS Hepatotoxicity General Population: Hepatic failure resulting in fatalities has occurred in patients receiving valproate and its derivatives. These incidents usually have occurred during the first six months of treatment. Serious or fatal hepatotoxicity may be preceded by non-specific symptoms such as malaise, weakness, lethargy, facial edema, anorexia, and vomiting. In patients with epilepsy, a loss of seizure control may also occur. Patients should be",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0339e27d-3dbf-4c37-a14e-f53557c08e19",
+   "summary": "The label for REMEDYREPACK INC.'s Divalproex Sodium was updated, featuring a boxed warning covering life-threatening adverse reactions including hepatotoxicity.",
+   "name_matches_source": true
+  },
+  {
+   "id": "052d351a-978b-6fc3-e063-6294a90aef55@20261222",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261222",
+   "name": "PROCHLORPERAZINE MALEATE",
+   "facts": "Updated label for PROCHLORPERAZINE MALEATE (Bionpharma Inc.). Boxed warning: WARNING Increased Mortality in Elderly Patients with Dementia-Related Psychosis Elderly patients with dementia-related psychosis treated with antipsychotic drugs are at an increased risk of death. Analyses of seventeen placebo-controlled trials (modal duration of 10 weeks), largely in patients taking atypical antipsychotic drugs, revealed a risk of death in drug-treated patients of between 1.6 times to 1.7 times the risk of death in placebo-treated patients. Over the course of a typical 10-week ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=052d351a-978b-6fc3-e063-6294a90aef55",
+   "summary": "Bionpharma Inc. updated the label for PROCHLORPERAZINE MALEATE, which carries a boxed warning addressing increased mortality in elderly patients with dementia-related psychosis.",
+   "name_matches_source": true
+  },
+  {
+   "id": "05888fb4-e7a9-4dbd-9011-d4c28c17eb33@20261228",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261228",
+   "name": "riociguat",
+   "facts": "Updated label for riociguat (Sandoz Inc). Boxed warning: WARNING: EMBRYO-FETAL TOXICITY Riociguat tablets are contraindicated for use during pregnancy because it may cause fetal harm based on animal data [see Contraindications ( 4.1 ), Warnings and Precautions ( 5.1 ) and Use in Specific Populations ( 8.1 )]. Exclude pregnancy prior to the start of treatment with riociguat tablets. Advise use of effective contraception prior to initiation of treatment, during treatment, and for one month after treatment with riociguat tablets. [see Dosage and Administ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05888fb4-e7a9-4dbd-9011-d4c28c17eb33",
+   "summary": "The label for Sandoz Inc's riociguat was updated, and its boxed warning covers embryo-fetal toxicity.",
+   "name_matches_source": true
+  }
+ ],
+ "why_it_matters": {
+  "text": "These updates matter for pharma safety and labeling teams monitoring products with critical boxed warnings for hepatotoxicity, mortality, and embryo-fetal toxicity (0339e27d-3dbf-4c37-a14e-f53557c08e19@20261223, 052d351a-978b-6fc3-e063-6294a90aef55@20261222, 05888fb4-e7a9-4dbd-9011-d4c28c17eb33@20261228).",
+  "sources": [
+   {
+    "id": "0339e27d-3dbf-4c37-a14e-f53557c08e19@20261223",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0339e27d-3dbf-4c37-a14e-f53557c08e19"
+   },
+   {
+    "id": "052d351a-978b-6fc3-e063-6294a90aef55@20261222",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=052d351a-978b-6fc3-e063-6294a90aef55"
+   },
+   {
+    "id": "05888fb4-e7a9-4dbd-9011-d4c28c17eb33@20261228",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05888fb4-e7a9-4dbd-9011-d4c28c17eb33"
+   }
+  ]
+ },
+ "checks": {
+  "lines": 3,
+  "linked_to_source": 3,
+  "name_matches_source": 3,
+  "dropped_unsourced": 0,
+  "missing_from_ai": 0,
+  "why_it_matters_cited": true
+ },
+ "cost": {
+  "tokens_in": 697,
+  "tokens_out": 553,
+  "usd": 0.00159,
+  "inr": 0.142
+ }
+}
