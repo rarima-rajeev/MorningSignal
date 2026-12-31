@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-31",
+ "mode": "Live run",
+ "run_at": "2026-12-31T19:25:28+00:00",
+ "trigger": "schedule",
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "items": [
+  {
+   "id": "009d8b89-eab9-43ba-b077-86bfa993a745@20261228",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261228",
+   "name": "Paroxetine",
+   "facts": "Updated label for Paroxetine (REMEDYREPACK INC.). Boxed warning: WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behaviors in pediatric and young adult patients in short-term studies. Closely monitor all antidepressant-treated patients for clinical worsening, and for emergence of suicidal thoughts and behaviors [see Warnings and Precautions ( 5.1 )] . Paroxetine tablets are not approved for use in pediatric patients [see Use in Specific Populations ( 8.4 )] . WARNING: SUICIDAL THOUGHTS AND BEHAVIORS See ful",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=009d8b89-eab9-43ba-b077-86bfa993a745",
+   "summary": "The label for REMEDYREPACK INC.'s Paroxetine was updated, and its boxed warning covers the risk of suicidal thoughts and behaviors in pediatric and young adult patients.",
+   "name_matches_source": true
+  },
+  {
+   "id": "02438044-d6a3-49e9-a1ac-3aad21ef2c8c@20261228",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261228",
+   "name": "Tikosyn",
+   "facts": "Updated label for Tikosyn (Pfizer Laboratories Div Pfizer Inc). Boxed warning: To minimize the risk of induced arrhythmia, patients initiated or re-initiated on TIKOSYN should be placed for a minimum of 3 days in a facility that can provide calculations of creatinine clearance, continuous electrocardiographic monitoring, and cardiac resuscitation. For detailed instructions regarding dose selection, see DOSAGE AND ADMINISTRATION .",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=02438044-d6a3-49e9-a1ac-3aad21ef2c8c",
+   "summary": "The label for Pfizer's Tikosyn was updated, and its boxed warning covers minimizing the risk of induced arrhythmia through specialized facility monitoring during initiation.",
+   "name_matches_source": true
+  },
+  {
+   "id": "02a845c3-4521-4926-e397-25ab536e7cf6@20261228",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261228",
+   "name": "Bupivacaine Hydrochloride",
+   "facts": "Updated label for Bupivacaine Hydrochloride (Hospira, Inc.). Boxed warning: WARNING: RISK OF CARDIAC ARREST WITH USE OF BUPIVACAINE HYDROCHLORIDE INJECTION IN OBSTETRICAL ANESTHESIA There have been reports of cardiac arrest with difficult resuscitation or death during use of Bupivacaine Hydrochloride Injection for epidural anesthesia in obstetrical patients. In most cases, this has followed use of the 0.75% (7.5 mg/mL) concentration. Resuscitation has been difficult or impossible despite apparently adequate preparation and appropriate management. Cardiac arrest has occu",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=02a845c3-4521-4926-e397-25ab536e7cf6",
+   "summary": "The label for Hospira, Inc.'s Bupivacaine Hydrochloride was updated, and its boxed warning covers the risk of cardiac arrest with obstetrical anesthesia use.",
+   "name_matches_source": true
+  }
+ ],
+ "why_it_matters": {
+  "text": "These label updates are important for pharma safety and labeling teams as they reinforce critical boxed warnings regarding suicidal behaviors, induced arrhythmias, and cardiac arrest [009d8b89-eab9-43ba-b077-86bfa993a745@20261228, 02438044-d6a3-49e9-a1ac-3aad21ef2c8c@20261228, 02a845c3-4521-4926-e397-25ab536e7cf6@20261228].",
+  "sources": [
+   {
+    "id": "009d8b89-eab9-43ba-b077-86bfa993a745@20261228",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=009d8b89-eab9-43ba-b077-86bfa993a745"
+   },
+   {
+    "id": "02438044-d6a3-49e9-a1ac-3aad21ef2c8c@20261228",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=02438044-d6a3-49e9-a1ac-3aad21ef2c8c"
+   },
+   {
+    "id": "02a845c3-4521-4926-e397-25ab536e7cf6@20261228",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=02a845c3-4521-4926-e397-25ab536e7cf6"
+   }
+  ]
+ },
+ "checks": {
+  "lines": 3,
+  "linked_to_source": 3,
+  "name_matches_source": 3,
+  "dropped_unsourced": 0,
+  "missing_from_ai": 0,
+  "why_it_matters_cited": true
+ },
+ "cost": {
+  "tokens_in": 668,
+  "tokens_out": 614,
+  "usd": 0.00174,
+  "inr": 0.154
+ }
+}
