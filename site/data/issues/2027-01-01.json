@@ -1,0 +1,43 @@
+{
+ "date": "2027-01-01",
+ "mode": "Live run",
+ "run_at": "2027-01-01T19:22:19+00:00",
+ "trigger": "schedule",
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "items": [
+  {
+   "id": "08f3c11c-9ba0-4c53-bf31-264725e611ea@20261229",
+   "kind": "Label update (label has a boxed warning)",
+   "date": "20261229",
+   "name": "Fluoxetine",
+   "facts": "Updated label for Fluoxetine (A-S Medication Solutions). Boxed warning: WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behavior in children, adolescents, and young adults in short-term studies. These studies did not show an increase in the risk of suicidal thoughts and behavior with antidepressant use in patients over age 24; there was a reduction in risk with antidepressant use in patients aged 65 and older [see Warnings and Precautions (5.1) ] . In patients of all ages who are started on antidepressant therapy,",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=08f3c11c-9ba0-4c53-bf31-264725e611ea",
+   "summary": "The drug label for Fluoxetine by A-S Medication Solutions was updated, and its boxed warning covers suicidal thoughts and behaviors.",
+   "name_matches_source": true
+  }
+ ],
+ "why_it_matters": {
+  "text": "This labeling update is important for pharma safety teams monitoring regulatory changes for Fluoxetine (08f3c11c-9ba0-4c53-bf31-264725e611ea@20261229).",
+  "sources": [
+   {
+    "id": "08f3c11c-9ba0-4c53-bf31-264725e611ea@20261229",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=08f3c11c-9ba0-4c53-bf31-264725e611ea"
+   }
+  ]
+ },
+ "checks": {
+  "lines": 1,
+  "linked_to_source": 1,
+  "name_matches_source": 1,
+  "dropped_unsourced": 0,
+  "missing_from_ai": 0,
+  "why_it_matters_cited": true
+ },
+ "cost": {
+  "tokens_in": 343,
+  "tokens_out": 193,
+  "usd": 0.00059,
+  "inr": 0.052
+ }
+}
